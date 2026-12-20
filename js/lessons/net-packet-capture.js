@@ -148,7 +148,7 @@ export default {
         ${flow('M46 116 L 92 116', { color: C.ink2, dur: .8, dots: 1, delay: .3 })}
         ${at(94, 88, funnel(), { d: .3 })}${pill(122, 70, 'capture filter', { bg: C.sun, fg: C.ink, size: 10, d: .4 })}${token(90, 156, 'port 53', { color: '#D08E10', d: .5, size: 10.5 })}
         ${flow('M152 116 L 184 116', { color: C.mint, dur: .8, dots: 1, delay: .7 })}
-        ${at(186, 92, doc({ lines: 3, accent: C.mint, label: 'pcap' }), { d: .7 })}
+        ${at(186, 92, doc({ lines: 3, accent: C.mint }), { d: .7 })}${txt(206, 158, '.pcap file', { size: 10, color: C.ink2, d: .8 })}
         ${flow('M232 116 L 262 116', { color: C.mint, dur: .8, dots: 1, delay: 1 })}
         ${at(266, 92, lens(), { d: 1 })}${pill(296, 70, 'display filter', { bg: C.lilac, size: 10, d: 1.1 })}${token(272, 156, 'dns', { color: C.lilac, d: 1.2, size: 10.5 })}
         ${card(12, 194, 164, 52, { title: 'Before saving', lines: ['the rest is never kept'], d: 1.3, size: 12 })}
@@ -189,16 +189,16 @@ export default {
       scene: () => svg(`${ground()}
         ${at(18, 116, nimbus({ mood: 'happy' }), { s: 1.05, anim: 'float' })}
         ${[[C.sky, 'DNS'], [C.lilac, 'TCP'], [C.mint, 'TLS'], [C.sun, 'ARP']].map(([c, l], i) => at(132 + i * 52, 118, packet({ color: c, label: l }), { s: 1.4, d: .2 + i * .12 })).join('')}
-        ${at(188, 88, lens(), { s: 1.5, d: .8, anim: 'float' })}
+        ${at(176, 40, lens(), { s: 1.3, d: .8, anim: 'float' })}
         ${pill(150, 206, 'capture', { bg: C.sky, size: 10.5, d: 1 })}${pill(226, 206, 'filter', { bg: C.lilac, size: 10.5, d: 1.1 })}${pill(306, 206, 'permission', { bg: C.mint, size: 10.5, d: 1.2 })}
       `, { label: 'Recap: Nimbus beside a row of packets under a magnifying glass' }),
     },
   ],
   quiz: [
     { q: 'You type the display filter dns and only 4 of 1,000 rows remain. What happened to the rest?', options: ['They were deleted from the file', 'They are still in the file, only hidden', 'They were sent again', 'They were encrypted'], answer: 1, why: 'A [[display filter|display-filter]] changes what you see, not what was captured.' },
-    { q: 'You capture on your laptop in an office with switches. Why don’t you see a colleague’s web traffic?', options: ['The switch sends their packets only to their port', 'Wireshark is broken', 'Their traffic was lost', 'You need a faster laptop'], answer: 0, why: 'A switch forwards packets only towards the right device. You see your own traffic plus broadcasts.' },
-    { q: 'You open a capture of an HTTPS visit. What can you still read?', options: ['The password typed', 'The page text', 'Addresses, ports and sizes', 'Nothing at all'], answer: 2, why: 'TLS encrypts the content, but the IP and TCP “envelope” stays readable.' },
-    { q: 'A friend asks you to capture the café Wi-Fi “just to see”. What should you do?', options: ['Do it quietly', 'Capture for only five minutes', 'Use -n so it’s anonymous', 'Say no: you don’t have the owner’s permission'], answer: 3, why: 'Only capture networks you own or are clearly allowed to. Other people’s traffic is private, and intercepting it can be illegal.' },
+    { q: 'You capture on your laptop in an office with switches. Why don’t you see a colleague’s web traffic?', options: ['Their traffic was lost', 'Wireshark is broken', 'The switch sends their packets only to their port', 'You need a faster laptop'], answer: 2, why: 'A switch forwards packets only towards the right device. You see your own traffic plus broadcasts.' },
+    { q: 'You open a capture of an HTTPS visit. What can you still read?', options: ['The password typed', 'The page text', 'Nothing at all', 'Addresses, ports and sizes'], answer: 3, why: 'TLS encrypts the content, but the IP and TCP “envelope” stays readable.' },
+    { q: 'A friend asks you to capture the café Wi-Fi “just to see”. What should you do?', options: ['Say no: you don’t have the owner’s permission', 'Capture for only five minutes', 'Use -n so it’s anonymous', 'Do it quietly'], answer: 0, why: 'Only capture networks you own or are clearly allowed to. Other people’s traffic is private, and intercepting it can be illegal.' },
   ],
   recap: 'A <b>packet capture</b> copies traffic into a <b>pcap</b> file. Use <b>tcpdump</b> or <b>Wireshark</b>, narrow it with <b>capture</b> and <b>display filters</b>, and only capture where you have <b>permission</b>.',
   sources: [

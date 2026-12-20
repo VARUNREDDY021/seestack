@@ -77,7 +77,7 @@ export default {
              <p>A packet that matches nothing hits the lowest rule, the <b>table-miss</b> entry. It often says: “ask the controller”.</p>`,
       key: 'Match fields in, instruction out.',
       scene: () => svg(`
-        ${at(14, 22, packet({ color: C.coral, label: 'packet' }), { s: 1.3 })}
+        ${at(22, 22, packet({ color: C.coral }), { s: 1.3 })}
         ${pill(150, 36, 'flow table in the switch', { bg: C.ink, size: 10.5, d: .2 })}
         ${ROW(14, 64, 332, [['MATCH', 12, C.muted], ['ACTION', 182, C.muted], ['HITS', 288, C.muted]], { fill: '#F2F5FF', d: .3, bold: true })}
         ${ROW(14, 100, 332, [['to 10.2.0.0/16', 12], ['out port 3', 182, '#0B6B54'], ['1,204', 288]], { d: .45 })}
@@ -180,10 +180,10 @@ export default {
     },
   ],
   quiz: [
-    { q: 'Which part of a switch moves each packet, fast, using a table?', options: ['The control plane', 'The data plane', 'The DNS server', 'The management screen'], answer: 1, why: 'The [[data plane|data-plane]] forwards; the [[control plane|control-plane]] decides what goes in the table.' },
-    { q: 'What does SDN move out of each switch?', options: ['The ports', 'The power supply', 'The decision-making (control plane)', 'The cables'], answer: 2, why: 'ONF: SDN physically separates the control plane from the forwarding plane.' },
-    { q: 'A packet matches no rule, and the table-miss rule says “send to controller”. What happens next?', options: ['The controller sees it and can add a new rule', 'The switch reboots', 'The packet loops forever', 'The internet goes down'], answer: 0, why: 'With [[OpenFlow|openflow]] the controller can add, update and delete flow entries in response.' },
-    { q: 'Why could Google run B4’s links near 100% full?', options: ['Its cables are extra thick', 'It turned off backups', 'It has no users', 'A central view places flows by path and priority'], answer: 3, why: 'Central traffic engineering spreads flows over paths and protects urgent traffic.' },
+    { q: 'Which part of a switch moves each packet, fast, using a table?', options: ['The control plane', 'The management screen', 'The DNS server', 'The data plane'], answer: 3, why: 'The [[data plane|data-plane]] forwards; the [[control plane|control-plane]] decides what goes in the table.' },
+    { q: 'What does SDN move out of each switch?', options: ['The ports', 'The decision-making (control plane)', 'The power supply', 'The cables'], answer: 1, why: 'ONF: SDN physically separates the control plane from the forwarding plane.' },
+    { q: 'A packet matches no rule, and the table-miss rule says “send to controller”. What happens next?', options: ['The packet loops forever', 'The switch reboots', 'The controller sees it and can add a new rule', 'The internet goes down'], answer: 2, why: 'With [[OpenFlow|openflow]] the controller can add, update and delete flow entries in response.' },
+    { q: 'Why could Google run B4’s links near 100% full?', options: ['A central view places flows by path and priority', 'It turned off backups', 'It has no users', 'Its cables are extra thick'], answer: 0, why: 'Central traffic engineering spreads flows over paths and protects urgent traffic.' },
   ],
   recap: '<b>SDN</b> separates the <b>control plane</b> (deciding) from the <b>data plane</b> (forwarding). A <b>controller</b> with a whole-network view writes <b>flow table</b> rules into simple switches.',
   sources: [

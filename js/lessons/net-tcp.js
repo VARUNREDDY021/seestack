@@ -28,8 +28,8 @@ export default {
       key: 'TCP numbers the data, gets receipts and resends what’s lost.',
       scene: () => svg(`${ground(222)}
         ${at(14, 152, laptop(), { s: .85, d: .1 })}
-        ${[[100, 168, 1], [132, 168, 2], [116, 146, 3]].map(([x, y, n], i) => at(x, y, packet({ color: [C.sky, C.mint, C.lilac][i], label: String(n) }), { s: 1.05, d: .3 + i * .15 })).join('')}
-        ${at(186, 146, person({ color: C.sun, hair: '#3B2A1E' }), { s: 1.25, d: .6 })}${at(210, 170, packet({ color: C.coral, label: '4' }), { s: 1, d: .8 })}
+        ${[[94, 164, 1], [136, 164, 2], [115, 136, 3]].map(([x, y, n], i) => at(x, y, packet({ color: [C.sky, C.mint, C.lilac][i], label: String(n) }), { s: 1.3, d: .3 + i * .15 })).join('')}
+        ${at(186, 146, person({ color: C.sun, hair: '#3B2A1E' }), { s: 1.25, d: .6 })}${at(210, 170, packet({ color: C.coral, label: '4' }), { s: 1.3, d: .8 })}
         ${flow('M240 196 H 286', { color: C.coral, dur: 1, dots: 2, delay: 1.1 })}
         ${at(290, 146, person({ color: C.lilac }), { s: 1.25, d: .5 })}
         ${bubble(196, 66, ['got 1, 2 and 3', 'signed!'], { w: 116, tail: 'br', d: 1.2 })}
@@ -192,7 +192,7 @@ export default {
       scene: () => svg(`${ground(226)}
         ${at(14, 150, laptop(), { s: .9, d: 0 })}${at(300, 138, server(), { s: 1, d: .1 })}
         <path d="M92 198 H 296" stroke="#CBD3F0" stroke-width="16" stroke-linecap="round"/>
-        ${at(150, 152, truck(), { s: 1.05, d: .3, anim: 'rise' })}${[0, 1, 2].map((i) => at(152 + i * 15, 138 - i * 3, packet({ color: [C.sky, C.mint, C.lilac][i], label: String(i + 1) }), { s: .6, d: .5 + i * .1 })).join('')}
+        ${at(150, 152, truck(), { s: 1.05, d: .3, anim: 'rise' })}${[0, 1, 2].map((i) => at(152 + i * 15, 138 - i * 3, packet({ color: [C.sky, C.mint, C.lilac][i] }), { s: .6, d: .5 + i * .1 })).join('')}
         ${flow('M92 198 H 296', { color: C.mint, dur: 1.6, dots: 3, delay: .6 })}
         ${pill(70, 50, 'numbered', { bg: C.sky, d: .8 })}${pill(180, 34, 'acknowledged', { bg: C.mint, d: 1 })}${pill(290, 50, 'resent if lost', { bg: C.coral, d: 1.2 })}
         ${at(144, 64, nimbus({ mood: 'happy' }), { s: .9, anim: 'float', d: 1.3 })}

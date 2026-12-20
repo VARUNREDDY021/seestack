@@ -171,7 +171,7 @@ export default {
       scene: () => svg(`${ground(234)}
         ${at(14, 150, laptop(), { s: .95 })}${at(144, 150, router({ color: C.coral }), { s: 1.1, d: .2 })}${at(300, 134, server(), { s: 1, d: .3 })}
         ${flow('M90 176 L 140 176', { color: C.sky, dur: .9, dots: 3, delay: .4 })}${flow('M222 176 L 294 176', { color: C.sky, dur: 1.1, dots: 2, delay: .7 })}
-        ${at(150, 66, packet({ color: C.coral, label: '3' }), { anim: 'float', d: .9 })}${at(180, 56, cross(), { s: .8, d: 1.1 })}
+        ${at(150, 66, packet({ color: C.coral, label: '3' }), { s: 1.3, anim: 'float', d: .9 })}${at(180, 56, cross(), { s: .8, d: 1.1 })}
         ${pill(118, 30, 'too busy: packet 3 dropped', { bg: C.coral, size: 10, d: 1 })}
         ${bubble(222, 72, ['Missing 3?', 'TCP asks again'], { w: 118, d: 1.4, tail: 'br', bg: C.mint2, size: 10.5 })}
       `, { label: 'A busy router drops packet 3 on the way to a server; TCP asks for it again' }),
@@ -189,8 +189,8 @@ export default {
   ],
   quiz: [
     { q: 'A router’s table has rules for 10.1.x.x and 10.2.x.x, plus a default route to the ISP. A packet for 10.9.4.4 arrives. Where does it go?', options: ['It is thrown away at once', 'To the 10.1 network', 'To the ISP, by the default route', 'Back to the sender'], answer: 2, why: 'No specific rule matches, so the [[default route|default-route]] is used.' },
-    { q: 'What is the main difference between a switch and a router?', options: ['A switch works inside one network; a router connects different networks', 'They are the same thing', 'A router only works with Wi-Fi', 'A switch connects you to the ISP'], answer: 0, why: 'A [[switch]] uses MAC addresses inside a LAN; a [[router]] uses IP addresses between networks.' },
-    { q: 'Two routers keep passing a packet back and forth by mistake. What stops it going round forever?', options: ['The switch notices', 'The packet gets heavier', 'The ISP phones the owner', 'Its TTL drops at every hop and it is discarded at zero'], answer: 3, why: 'The [[TTL|hop-limit]] countdown guarantees a looping packet dies.' },
+    { q: 'What is the main difference between a switch and a router?', options: ['A switch connects you to the ISP', 'They are the same thing', 'A router only works with Wi-Fi', 'A switch works inside one network; a router connects different networks'], answer: 3, why: 'A [[switch]] uses MAC addresses inside a LAN; a [[router]] uses IP addresses between networks.' },
+    { q: 'Two routers keep passing a packet back and forth by mistake. What stops it going round forever?', options: ['Its TTL drops at every hop and it is discarded at zero', 'The packet gets heavier', 'The ISP phones the owner', 'The switch notices'], answer: 0, why: 'The [[TTL|hop-limit]] countdown guarantees a looping packet dies.' },
     { q: 'Your laptop sends a packet to a website abroad. Which device in your home does it go to first?', options: ['The printer', 'Your home router, the default gateway', 'The nearest phone', 'Straight to the website'], answer: 1, why: 'Anything outside your LAN goes to the [[default gateway|default-gateway]].' },
   ],
   recap: 'A <b>router</b> joins networks and forwards each packet one <b>hop</b> closer using its <b>routing table</b>, with a <b>default route</b> for everything else. <b>TTL</b> stops packets looping, and your home router is your <b>default gateway</b>.',

@@ -112,7 +112,7 @@ export default {
         ${flow('M280 150 C 240 150, 230 190, 190 190 S 120 160, 92 152', { color: C.mint, dur: 1.6, dots: 3, delay: .8 })}
         <g class="pop" style="--d:.2s"><rect x="96" y="20" width="168" height="54" rx="14" fill="#fff" stroke="#D5DCF7" stroke-width="1.8"/><rect x="108" y="32" width="70" height="30" rx="9" fill="${C.mint}"/>
           <text x="143" y="52" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" ${MONO}>200</text><text x="188" y="52" font-size="14" font-weight="800" fill="${C.ink}" font-family="DM Sans, sans-serif">OK</text></g>
-        ${at(108, 214, doc({ accent: C.sky, lines: 3, label: 'HTML' }), { s: .6, d: 1.1 })}${txt(140, 238, 'the page, as HTML', { size: 10.5, anchor: 'start', color: C.ink2, d: 1.2 })}
+        ${at(108, 214, doc({ accent: C.sky, lines: 3 }), { s: .6, d: 1.1 })}${txt(140, 238, 'the page, as HTML', { size: 10.5, anchor: 'start', color: C.ink2, d: 1.2 })}
       `, { label: 'The server answers 200 OK and sends the HTML page as numbered packets through a router to the laptop' }),
     },
     {
@@ -195,10 +195,10 @@ export default {
     },
   ],
   quiz: [
-    { q: 'What must happen before your browser can connect to example.com?', options: ['Draw the page', 'Find its IP address with DNS', 'Receive a 200 OK', 'Paint the pixels'], answer: 1, why: 'A connection needs an address, so the [[DNS|dns]] lookup comes first.' },
-    { q: 'The server answers “404 Not Found”. What does that mean?', options: ['The server is switched off', 'Your Wi-Fi is broken', 'The server works, but that page doesn’t exist', 'DNS failed'], answer: 2, why: 'A [[status code|status-code]] comes from the server, so the server was reached. 404 means it has no such page.' },
-    { q: 'What do SYN, SYN-ACK and ACK do?', options: ['Encrypt the page', 'Look up the IP address', 'Draw the layout', 'Open a TCP connection'], answer: 3, why: 'They are the [[TCP|tcp]] three-way handshake. Encryption comes after, from [[TLS|tls]].' },
-    { q: 'The same site loads faster from a copy in your own city than from a server on another continent. Why?', options: ['Each round trip is shorter', 'Nearby servers use bigger letters', 'DNS is skipped forever', 'Pages are smaller at night'], answer: 0, why: 'Opening a page takes several round trips, and every one is quicker over a short distance. That’s what a [[CDN|cdn]] is for.' },
+    { q: 'What must happen before your browser can connect to example.com?', options: ['Draw the page', 'Receive a 200 OK', 'Find its IP address with DNS', 'Paint the pixels'], answer: 2, why: 'A connection needs an address, so the [[DNS|dns]] lookup comes first.' },
+    { q: 'The server answers “404 Not Found”. What does that mean?', options: ['The server is switched off', 'The server works, but that page doesn’t exist', 'Your Wi-Fi is broken', 'DNS failed'], answer: 1, why: 'A [[status code|status-code]] comes from the server, so the server was reached. 404 means it has no such page.' },
+    { q: 'What do SYN, SYN-ACK and ACK do?', options: ['Open a TCP connection', 'Look up the IP address', 'Draw the layout', 'Encrypt the page'], answer: 0, why: 'They are the [[TCP|tcp]] three-way handshake. Encryption comes after, from [[TLS|tls]].' },
+    { q: 'The same site loads faster from a copy in your own city than from a server on another continent. Why?', options: ['Pages are smaller at night', 'Nearby servers use bigger letters', 'DNS is skipped forever', 'Each round trip is shorter'], answer: 3, why: 'Opening a page takes several round trips, and every one is quicker over a short distance. That’s what a [[CDN|cdn]] is for.' },
   ],
   recap: 'Opening a page is five jobs: <b>look up</b> the address (DNS), <b>connect</b> (TCP and TLS on port 443), <b>ask</b> (HTTP request), <b>receive</b> (status code and HTML in packets) and <b>draw</b>.',
   sources: [

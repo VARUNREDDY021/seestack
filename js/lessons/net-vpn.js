@@ -79,11 +79,11 @@ export default {
             1: ['bad', 'Can usually see which sites you visit. HTTPS hides what is on the pages.'],
             2: ['bad', 'Can usually see which sites you visit, like the café can.'],
             3: ['note', 'Not involved: the VPN is off.'],
-            4: ['bad', 'Sees your real IP address.'],
+            4: ['note', 'Sees the public IP address you come from: here, the café’s.'],
           },
           on: {
             1: ['good', 'Sees only scrambled traffic going to a VPN server.'],
-            2: ['good', 'Sees that you use a VPN and how much data, nothing more.'],
+            2: ['good', 'Sees that you connect to a VPN server, when, and how much data. Not which sites.'],
             3: ['bad', 'Can see which sites you visit, as your ISP could before. You must trust it.'],
             4: ['note', 'Sees the VPN server’s address. If you log in, it still knows it’s you.'],
           },
@@ -158,10 +158,10 @@ export default {
         ${at(8, 46, laptop(), { s: 0.7 })}${at(212, 48, router({ color: C.lilac }), { s: 0.7, d: 0.2 })}
         ${flow('M262 70 L312 70', { color: C.coral, dur: 0.9, dots: 1, delay: 0.8 })}${at(316, 42, server(), { s: 0.7, d: 0.3 })}
         ${pill(134, 32, 'protected', { bg: C.lilac, size: 10, d: 0.5 })}${pill(288, 32, 'normal', { bg: C.coral, size: 10, d: 0.7 })}
-        ${[['fake login pages', 0], ['harmful downloads', 1], ['sites you log in to', 2]].map(([t, i]) => `<g class="rise" style="--d:${(1 + i * 0.2).toFixed(1)}s"><rect x="40" y="${124 + i * 42}" width="280" height="34" rx="12" fill="#fff" stroke="#D5DCF7" stroke-width="1.6"/>
+        ${[['fake login pages', 0], ['harmful downloads', 1], ['sites knowing it’s you', 2]].map(([t, i]) => `<g class="rise" style="--d:${(1 + i * 0.2).toFixed(1)}s"><rect x="40" y="${124 + i * 42}" width="280" height="34" rx="12" fill="#fff" stroke="#D5DCF7" stroke-width="1.6"/>
           <text x="80" y="${146 + i * 42}" font-size="11.5" font-weight="700" fill="${C.ink}" ${F}>${t}</text><text x="306" y="${146 + i * 42}" text-anchor="end" font-size="10.5" font-weight="700" fill="${C.muted}" ${F}>not stopped</text></g>
           ${at(48, 130 + i * 42, cross(), { s: 0.95, d: 1.1 + i * 0.2 })}`).join('')}
-      `, { label: 'The tunnel ends at the VPN server; after it traffic is normal. A VPN does not stop fake login pages, harmful downloads or sites you log in to' }),
+      `, { label: 'The tunnel ends at the VPN server; after it traffic is normal. A VPN does not stop fake login pages, harmful downloads or sites knowing it is you after you log in' }),
     },
     {
       tag: 'Recap',
@@ -177,9 +177,9 @@ export default {
   ],
   quiz: [
     { q: 'On café Wi-Fi with a VPN on, what can the café’s network see?', options: ['Every page you read', 'Your passwords', 'Scrambled traffic going to a VPN server', 'Nothing at all, not even that you are online'], answer: 2, why: 'The traffic is encrypted inside the tunnel, so only the outer label to the VPN server shows.' },
-    { q: 'A company wants its branch office and head office networks joined all the time, without users doing anything. Which fits?', options: ['A site-to-site VPN', 'A remote access VPN on each laptop', 'A CDN', 'A bigger router'], answer: 0, why: 'A [[site-to-site VPN|site-to-site-vpn]] links the two gateways, so it is invisible to users.' },
-    { q: 'You use a VPN and click a link to a fake bank login page. Does the VPN protect you?', options: ['Yes, VPNs block fake sites', 'Yes, the password is encrypted so it is safe', 'Only on Wi-Fi', 'No, the fake site still receives what you type'], answer: 3, why: 'A VPN protects the road, not the destination. [[Phishing|phishing]] works the same with or without it.' },
-    { q: 'In WireGuard, how does one side know the other?', options: ['By its public key', 'By its email address', 'By a shared password typed each time', 'By its MAC address'], answer: 0, why: 'Peers swap public keys, much like SSH keys, and each key gets a list of allowed IPs.' },
+    { q: 'A company wants its branch office and head office networks joined all the time, without users doing anything. Which fits?', options: ['A bigger router', 'A remote access VPN on each laptop', 'A CDN', 'A site-to-site VPN'], answer: 3, why: 'A [[site-to-site VPN|site-to-site-vpn]] links the two gateways, so it is invisible to users.' },
+    { q: 'You use a VPN and click a link to a fake bank login page. Does the VPN protect you?', options: ['No, the fake site still receives what you type', 'Yes, the password is encrypted so it is safe', 'Only on Wi-Fi', 'Yes, VPNs block fake sites'], answer: 0, why: 'A VPN protects the road, not the destination. [[Phishing|phishing]] works the same with or without it.' },
+    { q: 'In WireGuard, how does one side know the other?', options: ['By its email address', 'By its public key', 'By a shared password typed each time', 'By its MAC address'], answer: 1, why: 'Peers swap public keys, much like SSH keys, and each key gets a list of allowed IPs.' },
   ],
   recap: 'A <b>VPN</b> wraps and encrypts traffic between you and a <b>VPN gateway</b>. <b>Site-to-site</b> joins networks, <b>remote access</b> joins a device; <b>IPsec</b> and <b>WireGuard</b> build them. It protects the road, not where you go.',
   sources: [

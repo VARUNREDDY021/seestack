@@ -164,14 +164,14 @@ export default {
              <p>A port number is only a habit, not a lock: anyone can run anything on 443. On Linux, <code>ss -tln</code> lists the TCP ports your computer is listening on.</p>`,
       key: 'Fewer open ports, fewer ways in.',
       scene: () => svg(`
-        ${at(18, 30, terminal(['$ ss -tln', ['State   Local Address:Port', '#A9B2E6'], ['LISTEN  0.0.0.0:22', '#FFB4A8'], ['LISTEN  0.0.0.0:443', '#8CF0CF']], { w: 200, h: 102, size: 10 }), { anim: 'rise' })}
-        ${at(232, 20, shield(C.mint), { s: 1.5, d: .6 })}${txt(258, 96, 'firewall on', { size: 10.5, color: '#0B7A60', d: .8 })}
+        ${at(10, 14, terminal(['$ ss -tln', ['State  Recv-Q Send-Q Local Address:Port Peer Address:Port', '#A9B2E6'], ['LISTEN 0      128          0.0.0.0:22        0.0.0.0:*', '#FFB4A8'], ['LISTEN 0      511          0.0.0.0:443       0.0.0.0:*', '#8CF0CF']].map((l) => (Array.isArray(l) ? [l[0].replace(/ (?= )/g, '\u00a0'), l[1]] : l)), { w: 340, h: 100, size: 9.5, cursor: false }), { anim: 'rise' })}
+        ${txt(84, 240, 'firewall on', { size: 10.5, color: '#0B7A60', d: .8 })}
         ${at(24, 168, firewall(), { s: 1.2, d: .4 })}
         ${at(150, 172, door(443, { c: C.mint, state: 'open' }), { d: .7 })}${at(184, 148, check(), { s: .8, d: 1 })}
         ${at(210, 172, door(22, { c: C.lilac }), { d: .8 })}${at(244, 148, cross(), { s: .8, d: 1.1 })}
         ${at(270, 172, door(3306, { c: '#9AA1C8', state: 'dark' }), { d: .9 })}${txt(285, 236, 'closed', { size: 10.5, color: C.muted, d: 1.2 })}
         ${txt(165, 236, 'open', { size: 10.5, color: '#0B7A60', d: 1.1 })}${txt(225, 236, 'blocked', { size: 10.5, color: '#B5321E', d: 1.2 })}
-      `, { label: 'A terminal lists listening ports 22 and 443; the firewall lets 443 in, blocks 22, and 3306 is closed' }),
+      `, { label: 'ss -tln lists TCP ports 22 and 443 listening; the firewall lets 443 in, blocks 22, and 3306 is closed' }),
     },
     {
       tag: 'Recap',
@@ -189,9 +189,9 @@ export default {
     },
   ],
   quiz: [
-    { q: 'A server runs a website and email at the same IP address. How does a packet reach the website, not the email?', options: ['By its colour', 'By its destination port number', 'By its size', 'It goes to both'], answer: 1, why: 'The IP address finds the computer; the [[port]] number picks the program listening there.' },
+    { q: 'A server runs a website and email at the same IP address. How does a packet reach the website, not the email?', options: ['By its destination port number', 'By its colour', 'By its size', 'It goes to both'], answer: 0, why: 'The IP address finds the computer; the [[port]] number picks the program listening there.' },
     { q: 'You type https://example.com with no port. Which port does the browser use?', options: ['22', '53', '80', '443'], answer: 3, why: 'HTTPS uses port 443 unless the address says otherwise. Plain HTTP uses 80.' },
-    { q: 'You knock on port 25 of a server where no program listens on 25. What happens?', options: ['The connection is refused', 'The website opens', 'The server restarts', 'Your packet waits forever in the door'], answer: 0, why: 'No program is [[listening|listen]], so the computer turns the connection away.' },
+    { q: 'You knock on port 25 of a server where no program listens on 25. What happens?', options: ['Your packet waits forever in the door', 'The connection is refused', 'The server restarts', 'The website opens'], answer: 1, why: 'No program is [[listening|listen]], so the computer turns the connection away.' },
     { q: 'Why does your laptop use a different temporary port for each browser tab?', options: ['To look busy', 'Ports wear out', 'So each reply returns to the right tab', 'The server asks for odd numbers'], answer: 2, why: 'Each connection is your address and [[temporary port|ephemeral-port]] plus the server’s address and port, so replies can’t get mixed up.' },
   ],
   recap: 'The <b>IP address</b> finds the computer; the <b>port</b> finds the program. Web pages use <b>80</b> and <b>443</b>, your side uses a <b>temporary port</b>, and every open port should be one you need.',

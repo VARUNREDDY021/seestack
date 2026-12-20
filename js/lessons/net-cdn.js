@@ -184,9 +184,9 @@ export default {
   ],
   quiz: [
     { q: 'The first visitor today asks an edge for a photo it does not have. What happens?', options: ['The visitor gets an error', 'The edge fetches it from the origin, sends it on and keeps a copy', 'The edge makes up a photo', 'The visitor is sent to another country'], answer: 1, why: 'That is a [[cache miss|cache-miss]]. The copy it keeps turns the next request into a hit.' },
-    { q: 'A response says “Cache-Control: max-age=3600”. How long is a copy fresh?', options: ['One hour', 'One day', 'One week', 'Forever'], answer: 0, why: 'max-age counts seconds: 3,600 seconds is one hour.' },
-    { q: 'You fixed a typo in a file the CDN caches for a week. Visitors still see the old one. What helps?', options: ['Restart your laptop', 'Wait for DNS', 'Purge (invalidate) the file at the CDN', 'Make the file bigger'], answer: 2, why: 'Purging removes the old copies early, so the next request fetches the new file from the origin.' },
-    { q: 'Which response should a CDN never share between visitors?', options: ['The site logo', 'A public news article', 'A style sheet', 'A user’s account page'], answer: 3, why: 'Personal pages should be sent with <code>private</code> or <code>no-store</code>, so shared caches don’t keep them.' },
+    { q: 'A response says “Cache-Control: max-age=3600”. How long is a copy fresh?', options: ['Forever', 'One day', 'One week', 'One hour'], answer: 3, why: 'max-age counts seconds: 3,600 seconds is one hour.' },
+    { q: 'You fixed a typo in a file the CDN caches for a week. Visitors still see the old one. What helps?', options: ['Purge (invalidate) the file at the CDN', 'Wait for DNS', 'Restart your laptop', 'Make the file bigger'], answer: 0, why: 'Purging removes the old copies early, so the next request fetches the new file from the origin.' },
+    { q: 'Which response should a CDN never share between visitors?', options: ['The site logo', 'A public news article', 'A user’s account page', 'A style sheet'], answer: 2, why: 'Personal pages should be sent with <code>private</code> or <code>no-store</code>, so shared caches don’t keep them.' },
   ],
   recap: 'A <b>CDN</b> keeps copies near people. A <b>hit</b> is served from the copy; a <b>miss</b> goes to the <b>origin</b>. <b>Cache-Control</b> sets how long copies stay fresh, and personal pages must be <b>private</b>.',
   sources: [

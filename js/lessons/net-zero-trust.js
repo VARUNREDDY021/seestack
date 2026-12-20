@@ -166,9 +166,9 @@ export default {
   ],
   quiz: [
     { q: 'In a castle-and-moat network, an attacker takes over one laptop inside. What is the danger?', options: ['Nothing, the wall stops them', 'They can move to other machines easily', 'The internet slows down', 'The laptop gets faster'], answer: 1, why: 'Inside a castle, machines trust each other, so [[lateral movement|lateral-movement]] is easy.' },
-    { q: 'Under zero trust, does being on the office Wi-Fi give you access?', options: ['Yes, always', 'Yes, but only on Mondays', 'No, location alone is not trust', 'Only if you use Ethernet'], answer: 2, why: 'NIST’s tenet: network location alone does not imply trust.' },
+    { q: 'Under zero trust, does being on the office Wi-Fi give you access?', options: ['Yes, always', 'Yes, but only on Mondays', 'Only if you use Ethernet', 'No, location alone is not trust'], answer: 3, why: 'NIST’s tenet: network location alone does not imply trust.' },
     { q: 'Which part opens and closes the connection to the resource?', options: ['The policy enforcement point', 'The user’s browser', 'The DNS resolver', 'The policy engine'], answer: 0, why: 'The [[policy engine|policy-engine]] decides; the [[PEP|policy-enforcement-point]] carries out that decision.' },
-    { q: 'A salesperson with MFA and an updated laptop asks for payroll files. What does zero trust do?', options: ['Allow, she passed MFA', 'Allow, she is an employee', 'Restart her laptop', 'Deny, her job doesn’t need it'], answer: 3, why: 'Access is given with [[least privilege|least-privilege]], only what the task needs.' },
+    { q: 'A salesperson with MFA and an updated laptop asks for payroll files. What does zero trust do?', options: ['Allow, she passed MFA', 'Allow, she is an employee', 'Deny, her job doesn’t need it', 'Restart her laptop'], answer: 2, why: 'Access is given with [[least privilege|least-privilege]], only what the task needs.' },
   ],
   recap: '<b>Zero trust</b> never trusts a request just because of where it comes from. A <b>policy engine</b> checks identity, device and need, and a <b>gate (PEP)</b> enforces it for every request.',
   sources: [

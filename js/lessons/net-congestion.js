@@ -202,10 +202,10 @@ export default {
     },
   ],
   quiz: [
-    { q: 'A sender in slow start has a window of 10 packets. Nothing is lost. Roughly how big is it one round trip later?', options: ['11 packets', 'About 20 packets', '5 packets', 'Still 10 packets'], answer: 1, why: 'In [[slow start|slow-start]] each ACK adds about one packet, so the window roughly doubles each round trip.' },
+    { q: 'A sender in slow start has a window of 10 packets. Nothing is lost. Roughly how big is it one round trip later?', options: ['11 packets', 'Still 10 packets', '5 packets', 'About 20 packets'], answer: 3, why: 'In [[slow start|slow-start]] each ACK adds about one packet, so the window roughly doubles each round trip.' },
     { q: 'Three duplicate ACKs arrive. What does classic TCP do?', options: ['Resends the missing packet and halves its window', 'Doubles its window', 'Closes the connection', 'Ignores them'], answer: 0, why: 'Duplicate ACKs mean one packet is missing but later ones got through. TCP resends it at once and cuts the window in half (RFC 5681).' },
-    { q: 'After a loss, why does TCP grow by only about one packet per round trip?', options: ['To save battery', 'Because ACKs are slow', 'To look for spare room gently, without causing another jam', 'Because the receiver orders it'], answer: 2, why: 'That is the “additive increase” in [[AIMD|aimd]]: gentle up, sharp down.' },
-    { q: 'A router has a huge buffer, and loss-based senders keep it full. What do users notice?', options: ['Faster pages', 'No difference', 'Data lost forever', 'Longer delays'], answer: 3, why: 'Packets wait behind a long line. That is [[bufferbloat|bufferbloat]].' },
+    { q: 'After a loss, why does TCP grow by only about one packet per round trip?', options: ['To save battery', 'To look for spare room gently, without causing another jam', 'Because ACKs are slow', 'Because the receiver orders it'], answer: 1, why: 'That is the “additive increase” in [[AIMD|aimd]]: gentle up, sharp down.' },
+    { q: 'A router has a huge buffer, and loss-based senders keep it full. What do users notice?', options: ['Faster pages', 'No difference', 'Longer delays', 'Data lost forever'], answer: 2, why: 'Packets wait behind a long line. That is [[bufferbloat|bufferbloat]].' },
   ],
   recap: 'The <b>congestion window</b> limits data in flight. <b>Slow start</b> doubles it each round trip; a <b>lost packet</b> means slow down, and <b>AIMD</b> (add one, halve on loss) gives the sawtooth. <b>CUBIC</b> and <b>BBR</b> are newer recipes.',
   sources: [

@@ -172,9 +172,9 @@ export default {
     },
   ],
   quiz: [
-    { q: 'A switch gets a frame for a MAC address that is not in its table yet. What does it do?', options: ['Throws the frame away', 'Sends it out of every port except the one it came in on', 'Sends it back to the sender', 'Asks the ISP'], answer: 1, why: 'Unsure where the receiver is, a [[switch]] floods. When the receiver replies, the switch learns its port.' },
+    { q: 'A switch gets a frame for a MAC address that is not in its table yet. What does it do?', options: ['Sends it out of every port except the one it came in on', 'Throws the frame away', 'Sends it back to the sender', 'Asks the ISP'], answer: 0, why: 'Unsure where the receiver is, a [[switch]] floods. When the receiver replies, the switch learns its port.' },
     { q: 'Which address does a switch use to decide where to send a frame?', options: ['The website’s name', 'The IP address', 'The destination MAC address', 'The Wi-Fi password'], answer: 2, why: 'Switches work inside one LAN using [[MAC addresses|mac-address]].' },
-    { q: 'Your laptop knows the printer’s IP address but not its MAC address. What happens next?', options: ['It broadcasts an ARP question and the printer replies with its MAC', 'It guesses a MAC', 'It asks the IEEE', 'It cannot print'], answer: 0, why: '[[ARP|arp]] asks everyone on the local network; only the owner of that IP answers.' },
+    { q: 'Your laptop knows the printer’s IP address but not its MAC address. What happens next?', options: ['It guesses a MAC', 'It broadcasts an ARP question and the printer replies with its MAC', 'It asks the IEEE', 'It cannot print'], answer: 1, why: '[[ARP|arp]] asks everyone on the local network; only the owner of that IP answers.' },
     { q: 'Your phone shows one MAC address on your home Wi-Fi and another at a café. Why?', options: ['The phone is broken', 'Cafés change your SIM', 'MAC addresses wear out', 'Phones use a private, random MAC for each Wi-Fi network by default'], answer: 3, why: 'iOS 14+ and Android 10+ do this by default to make tracking harder.' },
   ],
   recap: 'A <b>MAC address</b> names a network adapter on the local network. A <b>switch</b> learns which port each MAC sits behind, and <b>ARP</b> finds the MAC for a local IP address.',

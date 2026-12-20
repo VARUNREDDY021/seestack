@@ -181,10 +181,10 @@ export default {
     },
   ],
   quiz: [
-    { q: 'You upgrade from 100 Mb/s to 1 Gb/s. A small web page hosted on another continent loads only a little faster. Why?', options: ['The upgrade did not work', 'Most of the time was waiting for round trips, which depend on distance', 'Web pages cannot use 1 Gb/s', 'The page is cached'], answer: 1, why: 'For small files, [[latency]] (round trips) dominates. More [[bandwidth]] mostly helps big transfers.' },
+    { q: 'You upgrade from 100 Mb/s to 1 Gb/s. A small web page hosted on another continent loads only a little faster. Why?', options: ['Most of the time was waiting for round trips, which depend on distance', 'The upgrade did not work', 'Web pages cannot use 1 Gb/s', 'The page is cached'], answer: 0, why: 'For small files, [[latency]] (round trips) dominates. More [[bandwidth]] mostly helps big transfers.' },
     { q: 'Roughly what is the best possible round trip over 1,000 km of fibre?', options: ['1 ms', '10 ms', '100 ms', '1 second'], answer: 1, why: 'About 5 µs per km one way: 5 ms there, 5 ms back.' },
     { q: 'Your Wi-Fi does 300 Mb/s, your home line 50 Mb/s. What is the most a download can reach?', options: ['300 Mb/s', '350 Mb/s', '50 Mb/s', '150 Mb/s'], answer: 2, why: 'End-to-end [[throughput]] is capped by the slowest link on the path.' },
-    { q: 'Which change lowers latency for users in another country?', options: ['A copy of the content on servers near them', 'A bigger hard disk', 'A faster plan for the server owner only', 'Bigger images'], answer: 0, why: 'Shorter distance means shorter round trips. That is what a [[CDN|cdn]] does.' },
+    { q: 'Which change lowers latency for users in another country?', options: ['A bigger hard disk', 'Bigger images', 'A faster plan for the server owner only', 'A copy of the content on servers near them'], answer: 3, why: 'Shorter distance means shorter round trips. That is what a [[CDN|cdn]] does.' },
   ],
   recap: '<b>Latency</b> is how long a trip takes, mostly set by distance: fibre costs about 5 µs per km. <b>Bandwidth</b> is the most a path can carry, and <b>throughput</b> is what you actually get. Cut latency with fewer <b>round trips</b> and closer servers.',
   sources: [

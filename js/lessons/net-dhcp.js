@@ -174,10 +174,10 @@ export default {
     },
   ],
   quiz: [
-    { q: 'A laptop joins Wi-Fi and has no address yet. How does it find the DHCP server?', options: ['It looks it up in DNS', 'It broadcasts a Discover to everyone nearby', 'It already knows the server’s address', 'It asks a website'], answer: 1, why: 'With no address and no idea where the server is, it shouts (broadcasts) a Discover on the local network.' },
-    { q: 'Your laptop has a 10-hour lease. When does it first try to renew?', options: ['After 1 hour', 'After 5 hours', 'After 10 hours', 'Never'], answer: 1, why: 'By default it renews at half the [[lease|dhcp-lease]] (T1 = 0.5 × lease).' },
-    { q: 'Your PC shows the address 169.254.12.7. What most likely happened?', options: ['It got a public address', 'Its lease was renewed', 'No DHCP server answered, so it picked its own local-only address', 'DNS is broken'], answer: 2, why: '169.254.x.x addresses are self-assigned and only reach devices on the same local network.' },
-    { q: 'Someone plugs a spare home router into the office network and people lose internet. Why?', options: ['It also answers DHCP and hands out wrong settings', 'It uses too much electricity', 'It blocks port 443', 'It slows down Wi-Fi'], answer: 0, why: 'A second (rogue) DHCP server can give out a wrong gateway or DNS server.' },
+    { q: 'A laptop joins Wi-Fi and has no address yet. How does it find the DHCP server?', options: ['It looks it up in DNS', 'It asks a website', 'It already knows the server’s address', 'It broadcasts a Discover to everyone nearby'], answer: 3, why: 'With no address and no idea where the server is, it shouts (broadcasts) a Discover on the local network.' },
+    { q: 'Your laptop has a 10-hour lease. When does it first try to renew?', options: ['After 5 hours', 'After 1 hour', 'After 10 hours', 'Never'], answer: 0, why: 'By default it renews at half the [[lease|dhcp-lease]] (T1 = 0.5 × lease).' },
+    { q: 'Your PC shows the address 169.254.12.7. What most likely happened?', options: ['It got a public address', 'No DHCP server answered, so it picked its own local-only address', 'Its lease was renewed', 'DNS is broken'], answer: 1, why: '169.254.x.x addresses are self-assigned and only reach devices on the same local network.' },
+    { q: 'Someone plugs a spare home router into the office network and people lose internet. Why?', options: ['It blocks port 443', 'It uses too much electricity', 'It also answers DHCP and hands out wrong settings', 'It slows down Wi-Fi'], answer: 2, why: 'A second (rogue) DHCP server can give out a wrong gateway or DNS server.' },
   ],
   recap: '<b>DHCP</b> gives each new device an address, gateway and DNS servers in four messages (<b>DORA</b>), as a <b>lease</b> it renews at half time.',
   sources: [

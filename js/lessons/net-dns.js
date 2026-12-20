@@ -210,9 +210,9 @@ export default {
     },
   ],
   quiz: [
-    { q: 'Why do we need DNS at all?', options: ['To make the internet faster', 'Computers connect by IP address, but people remember names', 'To encrypt websites', 'To stop viruses'], answer: 1, why: 'DNS turns a name like example.com into the [[IP address|ip-address]] a computer needs.' },
-    { q: 'In www.shop.example.org, which part is the top-level domain?', options: ['www', 'shop', 'example', 'org'], answer: 3, why: 'Names are read right to left. The rightmost part is the [[top-level domain|tld]].' },
-    { q: 'You visited a site a minute ago. You open it again. What usually happens with DNS?', options: ['The answer comes from a saved copy', 'The resolver asks the root servers again', 'The browser asks you for the IP address', 'Nothing: DNS is only used once a year'], answer: 0, why: 'Answers are [[cached|cache]] until their [[TTL|ttl]] runs out, so a repeat visit is answered nearby.' },
+    { q: 'Why do we need DNS at all?', options: ['To make the internet faster', 'To stop viruses', 'To encrypt websites', 'Computers connect by IP address, but people remember names'], answer: 3, why: 'DNS turns a name like example.com into the [[IP address|ip-address]] a computer needs.' },
+    { q: 'In www.shop.example.org, which part is the top-level domain?', options: ['org', 'shop', 'example', 'www'], answer: 0, why: 'Names are read right to left. The rightmost part is the [[top-level domain|tld]].' },
+    { q: 'You visited a site a minute ago. You open it again. What usually happens with DNS?', options: ['The resolver asks the root servers again', 'The answer comes from a saved copy', 'The browser asks you for the IP address', 'Nothing: DNS is only used once a year'], answer: 1, why: 'Answers are [[cached|cache]] until their [[TTL|ttl]] runs out, so a repeat visit is answered nearby.' },
     { q: 'Every website says “can’t find the server”. Your Wi-Fi is connected, and the same sites open fine on a friend’s phone. What is the likely problem?', options: ['Every website is down', 'Your screen is broken', 'Your DNS resolver is not answering', 'Your IP address is too long'], answer: 2, why: 'Without a DNS answer the browser has no address to connect to, even though the sites themselves are up.' },
   ],
   recap: '<b>DNS</b> is the internet’s phone book. A <b>resolver</b> walks the tree (root, top-level domain, the site’s own servers) and keeps copies until their <b>TTL</b> runs out.',

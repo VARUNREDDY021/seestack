@@ -168,9 +168,9 @@ export default {
     },
   ],
   quiz: [
-    { q: 'A brand-new resolver has nothing cached. How does it know where the root servers are?', options: ['It asks your phone', 'From its built-in root hints list', 'The .com servers tell it', 'It searches the web'], answer: 1, why: 'Resolvers ship with the [[root hints|root-server]]: the 13 root names and their IP addresses, published by IANA.' },
+    { q: 'A brand-new resolver has nothing cached. How does it know where the root servers are?', options: ['It asks your phone', 'The .com servers tell it', 'From its built-in root hints list', 'It searches the web'], answer: 2, why: 'Resolvers ship with the [[root hints|root-server]]: the 13 root names and their IP addresses, published by IANA.' },
     { q: 'What does a .com TLD server reply when asked for www.example.com?', options: ['The final IP address', 'A referral: which servers hold example.com', 'An error', 'The web page'], answer: 1, why: 'TLD servers point the way. Only the [[authoritative server|authoritative-server]] for example.com has the real record.' },
-    { q: 'You change your site’s A record. The TTL was 1 day. What may happen?', options: ['Everyone sees the change at once', 'Some visitors reach the old server for up to a day', 'The site goes offline for a day', 'The record is deleted'], answer: 1, why: 'Resolvers may keep the old answer until its [[TTL|ttl]] runs out.' },
+    { q: 'You change your site’s A record. The TTL was 1 day. What may happen?', options: ['Some visitors reach the old server for up to a day', 'Everyone sees the change at once', 'The site goes offline for a day', 'The record is deleted'], answer: 0, why: 'Resolvers may keep the old answer until its [[TTL|ttl]] runs out.' },
     { q: 'Which record type tells the world where to deliver email for a domain?', options: ['AAAA', 'CNAME', 'TXT', 'MX'], answer: 3, why: 'MX means “mail exchange”: the server that accepts mail for the domain.' },
   ],
   recap: 'A <b>resolver</b> walks the DNS tree from the <b>root</b> to the <b>TLD</b> to the <b>authoritative</b> server, then caches each answer for its <b>TTL</b>. Record types like A, AAAA, MX and CNAME say what kind of answer you get.',

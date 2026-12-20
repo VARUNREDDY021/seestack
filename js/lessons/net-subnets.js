@@ -29,9 +29,9 @@ export default {
   steps: [
     {
       tag: 'Story',
-      title: 'Street and house number',
-      body: `<p>A postal address has a <b>street</b> and a <b>house number</b>. Everyone on Lake Road shares the street part. Only the number is different.</p>
-             <p>An [[IP address|ip-address]] works the same way. The first part is the <b>network</b> (the street). The last part is the <b>host</b>, which means one device (the house).</p>`,
+      title: 'Where does the street end?',
+      body: `<p>In the IP addresses lesson you saw that an address is a <b>street</b> (the network) plus a <b>house number</b> (one device, called the <b>host</b>).</p>
+             <p>But how long is the street part? On Lake Road it might be three numbers; in a big company, only two. This lesson shows how a network says exactly where its street ends.</p>`,
       key: 'IP address = network part + host part.',
       scene: () => svg(`${ground(214)}
         <rect x="0" y="176" width="360" height="22" fill="#C3CEF0"/><path d="M8 187 H352" stroke="#fff" stroke-width="2.4" stroke-dasharray="14 10"/>

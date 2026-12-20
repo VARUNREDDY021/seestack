@@ -210,8 +210,8 @@ export default {
   ],
   quiz: [
     { q: 'Your phone is two floors and three walls away from the router. Which band will probably still reach it?', options: ['2.4 GHz', '5 GHz', '6 GHz', 'None of them can go through walls'], answer: 0, why: '2.4 GHz is slower but passes through walls and floors better than 5 or 6 GHz.' },
-    { q: 'Why is a games console often plugged in with a cable instead of Wi-Fi?', options: ['Cables are wireless', 'A cable doesn’t share the air, so the connection is steadier', 'Wi-Fi can’t carry games', 'Cables have no length limit'], answer: 1, why: 'An [[Ethernet|ethernet]] cable is a private wire, so neighbours and walls don’t disturb it.' },
-    { q: 'What travels inside a fibre-optic cable?', options: ['Water', 'Radio waves', 'Electricity', 'Pulses of light'], answer: 3, why: '[[Fibre|fibre-optic]] turns data into light that bounces along a glass core.' },
+    { q: 'Why is a games console often plugged in with a cable instead of Wi-Fi?', options: ['Cables are wireless', 'Cables have no length limit', 'Wi-Fi can’t carry games', 'A cable doesn’t share the air, so the connection is steadier'], answer: 3, why: 'An [[Ethernet|ethernet]] cable is a private wire, so neighbours and walls don’t disturb it.' },
+    { q: 'What travels inside a fibre-optic cable?', options: ['Water', 'Radio waves', 'Pulses of light', 'Electricity'], answer: 2, why: '[[Fibre|fibre-optic]] turns data into light that bounces along a glass core.' },
     { q: 'Your phone shows full Wi-Fi bars, but websites load slowly. What is a likely cause?', options: ['The phone has too many bars', 'The line from the router to the internet is slow or busy', 'Fibre stops working in the evening', 'Wi-Fi only works with cables plugged in'], answer: 1, why: 'Bars only measure the link to the router. The internet line behind it may be the slow part.' },
   ],
   recap: '<b>Wi-Fi</b> is shared radio (2.4, 5 and 6 GHz), <b>Ethernet</b> is a steady copper wire up to 100 m, and <b>fibre</b> carries light over long distances. Wi-Fi bars show the link to your router, not the internet.',

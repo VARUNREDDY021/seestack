@@ -14,4 +14,8 @@ export default {
   'content-fingerprint': { term: 'Content fingerprint', def: 'A short number worked out from a page’s content. Two pages with the same fingerprint are almost certainly the same.' },
   'crawler-trap': { term: 'Crawler trap', def: 'A set of URLs that never ends, such as a calendar with an endless “next month” link, which can keep a crawler busy forever.' },
   'conditional-request': { term: 'Conditional request', def: 'An HTTP request that says “only send the page if it changed”. If it did not, the server replies 304 Not Modified with no body.', eg: 'If-None-Match: "v7"' },
+  'collapse-key': { term: 'Collapse key', def: 'A label on push messages: a newer message with the same label replaces an older one that has not been delivered yet.', eg: 'Score updates for one match' },
+  'design-doc': { term: 'Design doc', def: 'A document written before building something, explaining the plan, the trade-offs and the options that were rejected.' },
+  'non-goal': { term: 'Non-goal', def: 'Something a project could reasonably do but has decided not to, written down so nobody assumes it.', eg: 'We won’t build our own SMS network.' },
+  'one-way-door': { term: 'One-way and two-way doors', def: 'A way to sort decisions: a two-way door is easy to undo, so decide fast; a one-way door is hard to undo, so slow down.' },
 };

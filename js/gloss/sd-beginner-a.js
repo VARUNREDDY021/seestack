@@ -20,4 +20,6 @@ export default {
   'vertical-scaling': { term: 'Vertical scaling (scaling up)', def: 'Handling more work by moving to a bigger machine, with more processors, memory or faster disks.' },
   'horizontal-scaling': { term: 'Horizontal scaling (scaling out)', def: 'Handling more work by adding more machines that run the same app and share the requests.' },
   'session-state': { term: 'Session state', def: 'Data about one user’s visit that must survive between requests, such as who is logged in or what is in the cart.' },
+  'weighted-round-robin': { term: 'Weighted round robin', def: 'Taking turns, but servers with a bigger weight get more turns.', eg: 'Weights 3, 1, 1: of every 5 requests, 3 go to the first server.' },
+  draining: { term: 'Draining', def: 'Taking a server out of service gently: it gets no new requests but finishes the ones it already has.' },
 };

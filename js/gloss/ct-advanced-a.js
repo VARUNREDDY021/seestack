@@ -15,4 +15,11 @@ export default {
   'cpu-throttling': { term: 'CPU throttling', def: 'When the kernel makes a container wait because it has used its share of CPU time. It runs slower but is not stopped.' },
   'qos-class': { term: 'QoS class', def: 'A label Kubernetes gives every pod from its requests and limits: Guaranteed, Burstable or BestEffort. It decides who is evicted first when a node runs short.' },
   'pod-eviction': { term: 'Pod eviction', def: 'When the kubelet stops pods on a node that is running short of memory or disk, to protect the node.' },
+  hpa: { term: 'HorizontalPodAutoscaler (HPA)', def: 'A Kubernetes object that raises or lowers how many pods a Deployment runs, to keep a metric such as average CPU near a target.' },
+  vpa: { term: 'VerticalPodAutoscaler (VPA)', def: 'An add-on that watches real CPU and memory use and sets better requests for pods, making them bigger or smaller.' },
+  'metrics-server': { term: 'Metrics Server', def: 'A Kubernetes add-on that collects current CPU and memory use of pods and nodes, so autoscalers and kubectl top can read it.' },
+  'cluster-autoscaler': { term: 'Cluster Autoscaler', def: 'A node autoscaler that adds nodes to groups you set up when pods cannot be scheduled, and removes nodes that are not needed.' },
+  karpenter: { term: 'Karpenter', def: 'A node autoscaler that creates individual machines sized for the pods that are waiting, and also handles node refresh and upgrades.' },
+  'max-surge': { term: 'maxSurge', def: 'In a rolling update, how many pods may exist above the wanted count. A number or a percentage (rounded up); the default is 25%.' },
+  'max-unavailable': { term: 'maxUnavailable', def: 'In a rolling update, how many of the wanted pods may be unavailable at once. A number or a percentage (rounded down); the default is 25%.' },
 };

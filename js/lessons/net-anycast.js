@@ -40,7 +40,7 @@ export default {
         ${tx(93, 38, 'unicast', { size: 13, weight: 800 })}${tx(267, 38, 'anycast', { size: 13, weight: 800 })}
         ${at(71, 100, server(), { d: .2 })}${tag(93, 180, ADDR, { d: .4 })}
         ${[[22, 60], [130, 60], [22, 212], [130, 212]].map(([x, y], i) => `${at(x, y - 14, phone(), { s: .5, d: .3 + i * .1 })}${flow(`M${x + 8} ${y} Q ${(x + 93) / 2} ${y < 100 ? 90 : 190} 93 ${y < 100 ? 110 : 178}`, { color: C.coral, dur: 1.7, dots: 1, delay: .5 + i * .2, r: 3.4, width: 1.6 })}`).join('')}
-        ${[[200, 64], [286, 64], [243, 150]].map(([x, y], i) => `${at(x, y, server({ led: C.mint }), { s: .72, d: .3 + i * .15 })}${tag(x + 16, y + 58, ADDR, { d: .5 + i * .15, size: 8.5 })}`).join('')}
+        ${[[200, 64], [286, 64], [243, 150]].map(([x, y], i) => `${at(x, y, server({ led: C.mint }), { s: .72, d: .3 + i * .15 })}${tag(x + 16, y + 58, ADDR, { d: .5 + i * .15, size: 9.5 })}`).join('')}
         ${[[200, 50, 216, 62], [330, 50, 312, 62], [202, 236, 236, 214], [334, 236, 276, 214]].map(([x, y, a, b], i) => `${at(x - 6, y - 26, phone(), { s: .45, d: .6 + i * .1 })}${flow(`M${x} ${y} L ${a} ${b}`, { color: C.mint, dur: .7, dots: 1, delay: .9 + i * .15, r: 3.2, width: 1.6 })}`).join('')}
       `, { label: 'Unicast: one server far from users. Anycast: three servers share one address, each user takes a short trip' }),
     },
@@ -162,15 +162,15 @@ export default {
       body: `<ul><li><b>Anycast</b>: the same address is announced from many sites with <b>BGP</b>.</li><li>Each user reaches a nearby copy, by network path.</li><li>DNS root servers and CDNs use it to be <b>fast</b>, <b>resilient</b> and to <b>soak up floods</b>. Take care with long sessions.</li></ul>`,
       scene: () => svg(`${ground()}
         ${at(180, 70, globe(44), { anim: 'fadein' })}
-        ${[[60, 150], [158, 168], [256, 150]].map(([x, y], i) => `${at(x, y, server({ led: C.mint }), { d: .2 + i * .15 })}${tag(x + 22, y - 12, ADDR, { d: .4 + i * .15, size: 8.5 })}`).join('')}
+        ${[[60, 150], [158, 168], [256, 150]].map(([x, y], i) => `${at(x, y, server({ led: C.mint }), { d: .2 + i * .15 })}${tag(x + 22, y - 12, ADDR, { d: .4 + i * .15, size: 9.5 })}`).join('')}
         ${at(252, 14, nimbus({ mood: 'happy' }), { s: .9, anim: 'float', d: .8 })}
       `, { label: 'Recap: three servers on the ground, each labelled with the same address' }),
     },
   ],
   quiz: [
-    { q: 'What makes an address “anycast”?', options: ['It is encrypted', 'The same address is announced from many places', 'It changes every hour', 'Only one computer may use it'], answer: 1, why: 'RFC 4786: one service address made available in many separate locations.' },
+    { q: 'What makes an address “anycast”?', options: ['The same address is announced from many places', 'It is encrypted', 'It changes every hour', 'Only one computer may use it'], answer: 0, why: 'RFC 4786: one service address made available in many separate locations.' },
     { q: 'There are 13 root server names. Roughly how many machines answer for them (December 2026)?', options: ['13', 'About 100', 'Over 2,000', 'Exactly 12'], answer: 2, why: 'root-servers.org listed 2,060 instances on 20 December 2026, thanks to anycast.' },
-    { q: 'One anycast site goes offline. What happens to its users?', options: ['Routing sends them to another site with the same address', 'They must type a new address', 'The whole service stops', 'Their DNS cache is deleted'], answer: 0, why: 'The site’s route disappears, so routers pick the next best path to the same address.' },
+    { q: 'One anycast site goes offline. What happens to its users?', options: ['They must type a new address', 'Routing sends them to another site with the same address', 'The whole service stops', 'Their DNS cache is deleted'], answer: 1, why: 'The site’s route disappears, so routers pick the next best path to the same address.' },
     { q: 'Why can anycast be tricky for a long download?', options: ['Downloads cannot use anycast addresses', 'It is too slow', 'It needs IPv6', 'A route change can send packets to a copy that doesn’t know the session'], answer: 3, why: 'RFC 4786 warns that stateful sessions such as [[TCP|tcp]] can break when the chosen node changes.' },
   ],
   recap: '<b>Anycast</b> puts one address in many places. <b>BGP</b> sends each user to a nearby copy, which makes services like the <b>DNS root</b> and CDNs fast, resilient and hard to flood.',

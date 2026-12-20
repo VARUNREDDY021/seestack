@@ -15,5 +15,4 @@ export default {
   'k8s-role': { term: 'Role (Kubernetes)', def: 'A list of allowed verbs on resources inside one namespace. A ClusterRole is the same idea for the whole cluster.', eg: 'pod-reader: get, watch, list pods' },
   'role-binding': { term: 'RoleBinding', def: 'Gives a Role or ClusterRole to users, groups or service accounts inside one namespace. A ClusterRoleBinding does it cluster-wide.' },
   'service-account': { term: 'Service account', def: 'A non-human identity in Kubernetes, used by pods and automation to talk to the API server.', eg: 'Each namespace has one called default.' },
-  'pod-security-standards': { term: 'Pod Security Standards', def: 'Three Kubernetes safety levels for pods: Privileged (no limits), Baseline (blocks known escapes) and Restricted (hardened).' },
 };

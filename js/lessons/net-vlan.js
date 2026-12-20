@@ -207,9 +207,9 @@ export default {
     },
   ],
   quiz: [
-    { q: 'A guest phone in VLAN 20 sends a broadcast. Who receives it?', options: ['Every device on the switch', 'Only devices in VLAN 20', 'Only the router', 'Nobody'], answer: 1, why: 'Each VLAN is its own [[broadcast domain|broadcast-domain]].' },
-    { q: 'Two switches must carry VLANs 10, 20 and 30 between them over one cable. What kind of port is that?', options: ['An access port', 'A console port', 'A trunk port', 'A power port'], answer: 2, why: 'A [[trunk port|trunk-port]] carries many VLANs, using 802.1Q tags to tell them apart.' },
-    { q: 'A finance laptop (VLAN 10) needs to reach a printer in VLAN 40. What must happen?', options: ['The traffic is routed between the VLANs', 'The switch merges the VLANs', 'The laptop changes its MAC address', 'Nothing, VLANs always talk'], answer: 0, why: 'A switch keeps VLANs apart; a router (or a routing switch) forwards between them.' },
+    { q: 'A guest phone in VLAN 20 sends a broadcast. Who receives it?', options: ['Only devices in VLAN 20', 'Nobody', 'Only the router', 'Every device on the switch'], answer: 0, why: 'Each VLAN is its own [[broadcast domain|broadcast-domain]].' },
+    { q: 'Two switches must carry VLANs 10, 20 and 30 between them over one cable. What kind of port is that?', options: ['An access port', 'A trunk port', 'A console port', 'A power port'], answer: 1, why: 'A [[trunk port|trunk-port]] carries many VLANs, using 802.1Q tags to tell them apart.' },
+    { q: 'A finance laptop (VLAN 10) needs to reach a printer in VLAN 40. What must happen?', options: ['The laptop changes its MAC address', 'The switch merges the VLANs', 'The traffic is routed between the VLANs', 'Nothing, VLANs always talk'], answer: 2, why: 'A switch keeps VLANs apart; a router (or a routing switch) forwards between them.' },
     { q: 'How many bits hold the VLAN ID in an 802.1Q tag?', options: ['4', '8', '16', '12'], answer: 3, why: 'Twelve bits, which is why VLAN numbers stop at 4094.' },
   ],
   recap: 'A <b>VLAN</b> turns one switch into separate networks. <b>Access ports</b> carry one VLAN untagged; <b>trunks</b> carry many, tagged with <b>802.1Q</b>. Crossing VLANs needs a <b>router</b>.',

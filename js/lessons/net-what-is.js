@@ -66,7 +66,7 @@ export default {
         ${at(14, 94, photo(70, 54), { d: 0 })}${txt(49, 172, 'your photo', { size: 10.5, color: C.ink2, d: .2 })}
         ${pill(180, 34, 'cut into packets', { bg: C.ink, size: 10.5, d: .3 })}
         ${[0, 1, 2, 3].map((i) => flow(`M92 ${88 + i * 22} C 150 ${70 + i * 30}, 210 ${70 + i * 30}, 266 ${88 + i * 22}`, { color: [C.sky, C.coral, C.mint, C.lilac][i], dur: 1.6 + i * .15, dots: 1, delay: .5 + i * .2 })).join('')}
-        ${[0, 1, 2, 3].map((i) => at(166, 64 + i * 34, packet({ color: [C.sky, C.coral, C.mint, C.lilac][i], label: String(i + 1) }), { d: .5 + i * .15 })).join('')}
+        ${[0, 1, 2, 3].map((i) => at(166, 64 + i * 34, packet({ color: [C.sky, C.coral, C.mint, C.lilac][i], label: String(i + 1) }), { s: 1.3, d: .5 + i * .15 })).join('')}
         <g class="pop" style="--d:1.2s"><g transform="translate(272 92)">
           ${[0, 1, 2, 3].map((i) => `<g transform="translate(${(i % 2) * 37} ${Math.floor(i / 2) * 28})"><rect width="35" height="26" rx="4" fill="${lit([C.sky, C.coral, C.mint, C.lilac][i])}"/>${tx(17.5, 17.5, String(i + 1), { size: 11, color: '#fff', weight: 800 })}</g>`).join('')}
         </g></g>
@@ -154,16 +154,16 @@ export default {
         ${at(144, 150, router(), { s: 1.15 })}
         ${at(24, 162, laptop(), { s: .95, d: .2 })}${at(286, 148, phone(), { s: 1.1, d: .3 })}${at(168, 52, nimbus({ mood: 'happy' }), { s: 1, anim: 'float', d: .6 })}
         ${flow('M98 186 L 140 182', { color: C.sky, dur: .9, dots: 2, delay: .5 })}${flow('M220 182 L 280 182', { color: C.coral, dur: .9, dots: 2, delay: .7 })}
-        ${at(54, 74, packet({ color: C.mint, label: '1' }), { anim: 'float', d: .8 })}${at(96, 108, packet({ color: C.lilac, label: '2' }), { anim: 'float', d: 1 })}
+        ${at(54, 74, packet({ color: C.mint, label: '1' }), { s: 1.3, anim: 'float', d: .8 })}${at(96, 108, packet({ color: C.lilac, label: '2' }), { s: 1.3, anim: 'float', d: 1 })}
         ${at(266, 86, envelope(), { anim: 'float', d: 1.1 })}
       `, { label: 'Recap: a laptop and a phone send packets through a router, with Nimbus smiling above' }),
     },
   ],
   quiz: [
-    { q: 'You send a 3 MB photo over a home Ethernet network. How does it travel?', options: ['As one big piece', 'Split into many packets that are rebuilt at the other end', 'Squeezed into a single packet', 'One letter of the file at a time'], answer: 1, why: 'One Ethernet packet carries at most 1,500 bytes, so a 3 MB photo needs thousands of [[packets|packet]].' },
-    { q: 'Your phone shows full Wi-Fi bars, but no website loads. What is the most likely reason?', options: ['Wi-Fi bars measure internet speed', 'Websites close at night', 'The router’s link to the internet is down', 'The phone needs a bigger screen'], answer: 2, why: 'Wi-Fi only links your phone to the [[router]]. The router needs its own working link to the internet.' },
+    { q: 'You send a 3 MB photo over a home Ethernet network. How does it travel?', options: ['As one big piece', 'Squeezed into a single packet', 'Split into many packets that are rebuilt at the other end', 'One letter of the file at a time'], answer: 2, why: 'One Ethernet packet carries at most 1,500 bytes, so a 3 MB photo needs thousands of [[packets|packet]].' },
+    { q: 'Your phone shows full Wi-Fi bars, but no website loads. What is the most likely reason?', options: ['The router’s link to the internet is down', 'Websites close at night', 'Wi-Fi bars measure internet speed', 'The phone needs a bigger screen'], answer: 0, why: 'Wi-Fi only links your phone to the [[router]]. The router needs its own working link to the internet.' },
     { q: 'Why can a phone from one company send a file to a laptop from another company?', options: ['All devices are secretly made in one factory', 'The router rewrites everything into its own brand', 'Phones and laptops never talk to each other', 'Both follow the same published protocols'], answer: 3, why: 'Shared [[protocols|protocol]], published as [[RFCs|rfc]], let any maker’s device understand any other.' },
-    { q: 'Which of these is a network?', options: ['A phone and a printer on the same Wi-Fi, sending data to each other', 'A laptop with every cable and radio switched off', 'A calculator', 'A paper notebook'], answer: 0, why: 'A [[network]] needs devices plus links that let them send data to each other.' },
+    { q: 'Which of these is a network?', options: ['A laptop with every cable and radio switched off', 'A phone and a printer on the same Wi-Fi, sending data to each other', 'A calculator', 'A paper notebook'], answer: 1, why: 'A [[network]] needs devices plus links that let them send data to each other.' },
   ],
   recap: 'A <b>network</b> is devices joined by links that follow shared rules called <b>protocols</b>. Data moves in small <b>packets</b>, and <b>clients</b> ask while <b>servers</b> answer.',
   sources: [

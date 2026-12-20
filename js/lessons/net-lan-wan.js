@@ -152,9 +152,9 @@ export default {
   ],
   quiz: [
     { q: 'A laptop and a printer in the same office are plugged into the same switch. What are they on?', options: ['A WAN', 'A LAN', 'Only the internet', 'Nothing: printers can’t join networks'], answer: 1, why: 'Devices in one place joined by a [[switch]] form a [[LAN|lan]].' },
-    { q: 'A hospital wants its two buildings in different cities to share one private network. What does it need?', options: ['A longer Wi-Fi antenna', 'A bigger switch', 'A WAN link between the two sites', 'A new printer'], answer: 2, why: 'A [[WAN|wan]] joins LANs that are far apart, often over links rented from a telecom company.' },
+    { q: 'A hospital wants its two buildings in different cities to share one private network. What does it need?', options: ['A longer Wi-Fi antenna', 'A bigger switch', 'A new printer', 'A WAN link between the two sites'], answer: 3, why: 'A [[WAN|wan]] joins LANs that are far apart, often over links rented from a telecom company.' },
     { q: 'Your home broadband stops working. Whose network connects your home router to the rest of the internet?', options: ['Your ISP’s', 'Your phone maker’s', 'Your neighbour’s', 'The IETF’s'], answer: 0, why: 'The [[ISP|isp]] provides the link from your home to other networks.' },
-    { q: 'You send a photo to your neighbour’s laptop next door. Which path is most likely?', options: ['Straight through the wall by radio', 'Through your router, out to the ISP network and back in through their router', 'It can’t be sent at all', 'Through a satellite every time'], answer: 1, why: 'Separate homes are separate LANs, so the data usually goes out through the providers and back in.' },
+    { q: 'You send a photo to your neighbour’s laptop next door. Which path is most likely?', options: ['Straight through the wall by radio', 'It can’t be sent at all', 'Through your router, out to the ISP network and back in through their router', 'Through a satellite every time'], answer: 2, why: 'Separate homes are separate LANs, so the data usually goes out through the providers and back in.' },
   ],
   recap: 'A <b>LAN</b> joins devices in one place, a <b>WAN</b> joins far-apart places, and your <b>ISP</b> connects your LAN to the <b>internet</b>: a network of networks.',
   sources: [

@@ -183,10 +183,10 @@ export default {
     },
   ],
   quiz: [
-    { q: 'In a big data centre, which traffic is usually much larger?', options: ['North-south, to users', 'East-west, server to server', 'Both are always equal', 'Traffic to printers'], answer: 1, why: 'Meta reported machine-to-machine traffic was orders of magnitude larger than traffic to the internet.' },
-    { q: 'In leaf-spine, what is each leaf connected to?', options: ['Only the next leaf', 'One core router', 'Every spine', 'The internet directly'], answer: 2, why: 'Every leaf links to every spine, so any two servers are leaf → spine → leaf apart.' },
+    { q: 'In a big data centre, which traffic is usually much larger?', options: ['North-south, to users', 'Both are always equal', 'East-west, server to server', 'Traffic to printers'], answer: 2, why: 'Meta reported machine-to-machine traffic was orders of magnitude larger than traffic to the internet.' },
+    { q: 'In leaf-spine, what is each leaf connected to?', options: ['Only the next leaf', 'One core router', 'The internet directly', 'Every spine'], answer: 3, why: 'Every leaf links to every spine, so any two servers are leaf → spine → leaf apart.' },
     { q: 'One of four spines fails. What happens?', options: ['Traffic shares the other three spines', 'The whole data centre stops', 'Leaves connect to each other', 'All flows must restart on the internet'], answer: 0, why: '[[ECMP|ecmp]] uses the remaining equal paths, so you lose some capacity, not the network.' },
-    { q: 'Why does ECMP hash per flow instead of spraying each packet on a random path?', options: ['It is cheaper', 'Hashing is a legal rule', 'To use fewer spines', 'So one connection’s packets take the same path and stay in order'], answer: 3, why: 'RFC 2992: the same flow keeps the same next hop, which TCP prefers.' },
+    { q: 'Why does ECMP hash per flow instead of spraying each packet on a random path?', options: ['It is cheaper', 'So one connection’s packets take the same path and stay in order', 'To use fewer spines', 'Hashing is a legal rule'], answer: 1, why: 'RFC 2992: the same flow keeps the same next hop, which TCP prefers.' },
   ],
   recap: 'Data centres carry mostly <b>east-west</b> traffic. A <b>leaf-spine</b> (Clos) fabric links every leaf to every spine, and <b>ECMP</b> spreads flows across them; add spines to grow.',
   sources: [

@@ -207,8 +207,8 @@ export default {
   quiz: [
     { q: 'You unplug the cable and switch to Wi-Fi. Which layer changed?', options: ['Application', 'Transport', 'Link', 'All of them'], answer: 2, why: 'Only the bottom [[layer|tcp-ip-model]] changed. Your browser and TCP carry on as before. That’s the point of layers.' },
     { q: 'Which layer’s header carries the port numbers?', options: ['Transport', 'Internet', 'Link', 'Physical'], answer: 0, why: 'TCP and UDP headers hold the ports, so the data reaches the right program.' },
-    { q: 'What happens as data goes down the layers on the sender?', options: ['Each layer deletes the one above', 'Each layer adds its own header', 'The data gets shorter', 'Nothing until the cable'], answer: 1, why: 'That wrapping is [[encapsulation]]. The receiver peels the headers off in reverse.' },
-    { q: 'An engineer says “that’s a layer 3 problem”. Where should you look?', options: ['The app’s code', 'The cable', 'Port numbers', 'IP addresses and routing'], answer: 3, why: 'People use [[OSI|osi-model]] numbers. Layer 3 is the network layer, where IP lives.' },
+    { q: 'What happens as data goes down the layers on the sender?', options: ['Each layer deletes the one above', 'Nothing until the cable', 'The data gets shorter', 'Each layer adds its own header'], answer: 3, why: 'That wrapping is [[encapsulation]]. The receiver peels the headers off in reverse.' },
+    { q: 'An engineer says “that’s a layer 3 problem”. Where should you look?', options: ['The app’s code', 'IP addresses and routing', 'Port numbers', 'The cable'], answer: 1, why: 'People use [[OSI|osi-model]] numbers. Layer 3 is the network layer, where IP lives.' },
   ],
   recap: 'Networking is built in <b>layers</b>. <b>OSI</b> names 7 and gives us the numbers; <b>TCP/IP</b> uses 4. Each layer adds a <b>header</b> on the way down and removes it on the way up.',
   sources: [

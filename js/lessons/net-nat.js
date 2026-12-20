@@ -91,7 +91,7 @@ export default {
     },
     {
       tag: 'Try it',
-      title: 'Be the router',
+      title: 'Fill the NAT table',
       body: `<p>Send each device to a website and watch the table fill. Then let a <b>stranger</b> knock on your public address out of the blue.</p>`,
       key: 'No table entry, no way in.',
       mount(el) {
@@ -201,10 +201,10 @@ export default {
     },
   ],
   quiz: [
-    { q: 'Your laptop at 192.168.1.10 opens a website. Which sender address does the website see?', options: ['192.168.1.10', 'Your router’s public address', 'The website’s own address', 'No address at all'], answer: 1, why: '[[NAT|nat]] swaps the private address for the router’s [[public address|public-ip]] on the way out.' },
-    { q: 'A reply arrives at the router on outside port 40002. How does the router know where it goes?', options: ['It sends it to every device', 'It asks the website', 'It looks up port 40002 in its NAT table', 'It guesses'], answer: 2, why: 'The [[NAT table|nat-table]] links each outside port to one device and port inside.' },
+    { q: 'Your laptop at 192.168.1.10 opens a website. Which sender address does the website see?', options: ['192.168.1.10', 'The website’s own address', 'Your router’s public address', 'No address at all'], answer: 2, why: '[[NAT|nat]] swaps the private address for the router’s [[public address|public-ip]] on the way out.' },
+    { q: 'A reply arrives at the router on outside port 40002. How does the router know where it goes?', options: ['It sends it to every device', 'It asks the website', 'It guesses', 'It looks up port 40002 in its NAT table'], answer: 3, why: 'The [[NAT table|nat-table]] links each outside port to one device and port inside.' },
     { q: 'A stranger sends a packet to your public address on a port with no table entry. What happens?', options: ['The router drops it', 'It reaches your laptop', 'It reaches every device', 'The router replies with your private address'], answer: 0, why: 'No entry means nowhere to send it, unless you set up [[port forwarding|port-forwarding]].' },
-    { q: 'Why can millions of homes all use 192.168.1.10 at once?', options: ['Each home pays for it', 'IPv4 has enough for everyone', 'Routers change it every second', 'It’s a private address: never routed on the internet, so it never clashes'], answer: 3, why: '[[Private addresses|private-ip]] only mean something inside their own network.' },
+    { q: 'Why can millions of homes all use 192.168.1.10 at once?', options: ['Each home pays for it', 'It’s a private address: never routed on the internet, so it never clashes', 'Routers change it every second', 'IPv4 has enough for everyone'], answer: 1, why: '[[Private addresses|private-ip]] only mean something inside their own network.' },
   ],
   recap: 'Inside, devices use <b>private addresses</b>. The router’s <b>NAT</b> swaps them for one <b>public address</b> and keeps a <b>NAT table</b> so replies find the right device. Strangers get in only through <b>port forwarding</b>.',
   sources: [

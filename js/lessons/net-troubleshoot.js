@@ -223,8 +223,8 @@ export default {
     },
   ],
   quiz: [
-    { q: 'curl says “Could not resolve host”. What should you check first?', options: ['The web app’s code', 'DNS: does the name have an address?', 'The server’s disk', 'Your screen brightness'], answer: 1, why: '“Resolve” means turning the name into an address. Run <code>dig</code> and look at the status.' },
-    { q: 'traceroute shows hop 3 as “* * *”, but hops 4 and 5 answer normally. What does that tell you?', options: ['Hop 3 is blocking all traffic', 'The site is down', 'Hop 3 just does not reply to probes; traffic passes through it', 'DNS is broken'], answer: 2, why: 'If later hops answer, packets got through hop 3. It simply stayed quiet.' },
+    { q: 'curl says “Could not resolve host”. What should you check first?', options: ['The web app’s code', 'The server’s disk', 'DNS: does the name have an address?', 'Your screen brightness'], answer: 2, why: '“Resolve” means turning the name into an address. Run <code>dig</code> and look at the status.' },
+    { q: 'traceroute shows hop 3 as “* * *”, but hops 4 and 5 answer normally. What does that tell you?', options: ['Hop 3 is blocking all traffic', 'Hop 3 just does not reply to probes; traffic passes through it', 'The site is down', 'DNS is broken'], answer: 1, why: 'If later hops answer, packets got through hop 3. It simply stayed quiet.' },
     { q: 'A server does not answer ping, but the site opens in a browser. How can that be?', options: ['A firewall blocks ICMP but allows web traffic', 'The browser is lying', 'Ping only works on Wi-Fi', 'DNS is broken'], answer: 0, why: 'Many networks block [[ICMP|icmp]]. No ping reply alone does not mean the server is down.' },
     { q: 'dig works, ping works, traceroute reaches the server, but curl shows “HTTP/2 502”. Where is the problem?', options: ['DNS', 'The network path', 'Your Wi-Fi', 'The app behind the proxy or load balancer'], answer: 3, why: '502 Bad Gateway: the proxy got an invalid reply from the server behind it.' },
   ],

@@ -10,4 +10,11 @@ export default {
   'two-phase-commit': { term: 'Two-phase commit (2PC)', def: 'A way to commit one change across several databases: a coordinator first asks all of them to prepare and vote, then tells all of them to commit or roll back.' },
   saga: { term: 'Saga', def: 'A long job split into a chain of small local transactions. If one step fails, compensating steps undo the earlier ones in reverse order.' },
   'compensating-transaction': { term: 'Compensating transaction', def: 'A step that undoes the effect of an earlier step in a saga, by doing a new opposite action.', eg: 'Refund a payment; release reserved stock.' },
+  'event-driven': { term: 'Event-driven design', def: 'A way of building systems where parts announce what happened (events) and other parts react, instead of calling each other directly.' },
+  event: { term: 'Event', def: 'A message saying something already happened, usually named in the past tense. Anyone interested may react; the sender doesn’t wait for a reply.', eg: 'OrderPlaced' },
+  'event-sourcing': { term: 'Event sourcing', def: 'Storing every change to data as an event, in order, and working out the current state by replaying those events.' },
+  cqrs: { term: 'CQRS', def: 'Command Query Responsibility Segregation: using one model to change data and a separate model to read it.' },
+  'inverted-index': { term: 'Inverted index', def: 'A list of every word in a set of documents, with, for each word, the documents that contain it. Search engines use it to find matches without reading every document.', eg: 'fox → documents 1, 2' },
+  'search-token': { term: 'Token (search)', def: 'One small piece of text, usually a word, that a search engine gets after splitting and tidying text (for example lowercasing).', eg: '“Foxes” → fox' },
+  bm25: { term: 'BM25', def: 'The usual formula search engines use to score matches: rare words, repeated words and matches in shorter text score higher.' },
 };

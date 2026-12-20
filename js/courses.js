@@ -232,7 +232,7 @@ export const TOPICS = [
     blurb: "How data really moves: IP, DNS, TCP, HTTP and the whole internet.",
     color: '#FF6F59',
     tint: '#FFE3DD',
-    live: false,
+    live: true,
     levels: [
       {
         id: 'beginner', title: "Beginner", subtitle: "Networks from zero",
@@ -241,30 +241,30 @@ export const TOPICS = [
           {
             title: "What a network is", sub: "Connecting things together", color: '#FF6F59',
             lessons: [
-              { id: "net-what-is", title: "What is a network?", mins: 5, icon: "🕸️", ready: false },
-              { id: "net-lan-wan", title: "Home, office and the internet", mins: 5, icon: "🏠", ready: false },
+              { id: "net-what-is", title: "What is a network?", mins: 5, icon: "🕸️", ready: true },
+              { id: "net-lan-wan", title: "Home, office and the internet", mins: 5, icon: "🏠", ready: true },
             ],
           },
           {
             title: "Addresses", sub: "Every device needs one", color: '#FFC23D',
             lessons: [
-              { id: "net-ip", title: "IP addresses", mins: 6, icon: "🔢", ready: false },
-              { id: "net-mac-switch", title: "MAC addresses and switches", mins: 5, icon: "🔌", ready: false },
+              { id: "net-ip", title: "IP addresses", mins: 6, icon: "🔢", ready: true },
+              { id: "net-mac-switch", title: "MAC addresses and switches", mins: 5, icon: "🔌", ready: true },
             ],
           },
           {
             title: "Finding the way", sub: "Routers and names", color: '#1FBF9A',
             lessons: [
-              { id: "net-routers", title: "Routers: the post office", mins: 5, icon: "📮", ready: false },
-              { id: "net-dns", title: "DNS: the phone book", mins: 6, icon: "📖", ready: false },
-              { id: "net-ports", title: "Ports: doors on a computer", mins: 5, icon: "🚪", ready: false },
+              { id: "net-routers", title: "Routers: the post office", mins: 5, icon: "📮", ready: true },
+              { id: "net-dns", title: "DNS: the phone book", mins: 6, icon: "📖", ready: true },
+              { id: "net-ports", title: "Ports: doors on a computer", mins: 5, icon: "🚪", ready: true },
             ],
           },
           {
             title: "The web", sub: "From link to page", color: '#8B6CFF',
             lessons: [
-              { id: "net-wifi-cables", title: "Wi-Fi, cables and fibre", mins: 5, icon: "📶", ready: false },
-              { id: "net-open-website", title: "What happens when you open a website", mins: 7, icon: "🌐", ready: false },
+              { id: "net-wifi-cables", title: "Wi-Fi, cables and fibre", mins: 5, icon: "📶", ready: true },
+              { id: "net-open-website", title: "What happens when you open a website", mins: 7, icon: "🌐", ready: true },
             ],
           },
         ],
@@ -276,30 +276,30 @@ export const TOPICS = [
           {
             title: "Layers", sub: "Who does what", color: '#FF6F59',
             lessons: [
-              { id: "net-layers", title: "The layer cake: OSI and TCP/IP", mins: 7, icon: "🍰", ready: false },
+              { id: "net-layers", title: "The layer cake: OSI and TCP/IP", mins: 7, icon: "🍰", ready: true },
             ],
           },
           {
             title: "Delivery", sub: "Reliable or fast", color: '#FFC23D',
             lessons: [
-              { id: "net-tcp", title: "TCP: the careful courier", mins: 7, icon: "🤝", ready: false },
-              { id: "net-udp", title: "UDP: fast and loose", mins: 5, icon: "💨", ready: false },
+              { id: "net-tcp", title: "TCP: the careful courier", mins: 7, icon: "🤝", ready: true },
+              { id: "net-udp", title: "UDP: fast and loose", mins: 5, icon: "💨", ready: true },
             ],
           },
           {
             title: "Address plans", sub: "Splitting and sharing addresses", color: '#1FBF9A',
             lessons: [
-              { id: "net-subnets", title: "Subnets and CIDR", mins: 8, icon: "✂️", ready: false },
-              { id: "net-nat", title: "NAT: many devices, one address", mins: 6, icon: "🎭", ready: false },
-              { id: "net-dhcp", title: "DHCP: addresses on arrival", mins: 5, icon: "🎟️", ready: false },
-              { id: "net-ipv6", title: "IPv6: never run out", mins: 6, icon: "♾️", ready: false },
+              { id: "net-subnets", title: "Subnets and CIDR", mins: 8, icon: "✂️", ready: true },
+              { id: "net-nat", title: "NAT: many devices, one address", mins: 6, icon: "🎭", ready: true },
+              { id: "net-dhcp", title: "DHCP: addresses on arrival", mins: 5, icon: "🎟️", ready: true },
+              { id: "net-ipv6", title: "IPv6: never run out", mins: 6, icon: "♾️", ready: true },
             ],
           },
           {
             title: "Safe and named", sub: "Padlocks and lookups", color: '#8B6CFF',
             lessons: [
-              { id: "net-https", title: "HTTPS and TLS: the padlock", mins: 7, icon: "🔒", ready: false },
-              { id: "net-dns-deep", title: "DNS in depth", mins: 7, icon: "🧭", ready: false },
+              { id: "net-https", title: "HTTPS and TLS: the padlock", mins: 7, icon: "🔒", ready: true },
+              { id: "net-dns-deep", title: "DNS in depth", mins: 7, icon: "🧭", ready: true },
             ],
           },
         ],
@@ -311,30 +311,30 @@ export const TOPICS = [
           {
             title: "The global internet", sub: "How networks find each other", color: '#FF6F59',
             lessons: [
-              { id: "net-bgp", title: "BGP: the internet’s map", mins: 8, icon: "🗺️", ready: false },
-              { id: "net-cdn", title: "CDNs: copies near you", mins: 6, icon: "📍", ready: false },
+              { id: "net-bgp", title: "BGP: the internet’s map", mins: 8, icon: "🗺️", ready: true },
+              { id: "net-cdn", title: "CDNs: copies near you", mins: 6, icon: "📍", ready: true },
             ],
           },
           {
             title: "Inside a company", sub: "Split, guard and tunnel", color: '#FFC23D',
             lessons: [
-              { id: "net-vlan", title: "VLANs: many networks, one switch", mins: 6, icon: "🧩", ready: false },
-              { id: "net-firewalls", title: "Firewalls", mins: 7, icon: "🧱", ready: false },
-              { id: "net-vpn", title: "VPNs: private tunnels", mins: 6, icon: "🚇", ready: false },
+              { id: "net-vlan", title: "VLANs: many networks, one switch", mins: 6, icon: "🧩", ready: true },
+              { id: "net-firewalls", title: "Firewalls", mins: 7, icon: "🧱", ready: true },
+              { id: "net-vpn", title: "VPNs: private tunnels", mins: 6, icon: "🚇", ready: true },
             ],
           },
           {
             title: "Speed", sub: "Fast and smooth", color: '#1FBF9A',
             lessons: [
-              { id: "net-load-balancing", title: "Load balancing: layer 4 and 7", mins: 7, icon: "⚖️", ready: false },
-              { id: "net-http-versions", title: "HTTP/1.1, HTTP/2 and HTTP/3", mins: 7, icon: "🚀", ready: false },
-              { id: "net-latency", title: "Latency, bandwidth, throughput", mins: 6, icon: "⏱️", ready: false },
+              { id: "net-load-balancing", title: "Load balancing: layer 4 and 7", mins: 7, icon: "⚖️", ready: true },
+              { id: "net-http-versions", title: "HTTP/1.1, HTTP/2 and HTTP/3", mins: 7, icon: "🚀", ready: true },
+              { id: "net-latency", title: "Latency, bandwidth, throughput", mins: 6, icon: "⏱️", ready: true },
             ],
           },
           {
             title: "Fixing things", sub: "Tools of the trade", color: '#8B6CFF',
             lessons: [
-              { id: "net-troubleshoot", title: "Troubleshooting: ping, traceroute, dig", mins: 8, icon: "🩺", ready: false },
+              { id: "net-troubleshoot", title: "Troubleshooting: ping, traceroute, dig", mins: 8, icon: "🩺", ready: true },
             ],
           },
         ],
@@ -346,30 +346,30 @@ export const TOPICS = [
           {
             title: "Defend", sub: "When traffic attacks", color: '#FF6F59',
             lessons: [
-              { id: "net-ddos", title: "DDoS: flood defence", mins: 7, icon: "🌊", ready: false },
-              { id: "net-zero-trust", title: "Zero trust: never assume", mins: 7, icon: "🕵️", ready: false },
+              { id: "net-ddos", title: "DDoS: flood defence", mins: 7, icon: "🌊", ready: true },
+              { id: "net-zero-trust", title: "Zero trust: never assume", mins: 7, icon: "🕵️", ready: true },
             ],
           },
           {
             title: "Modern networks", sub: "Software in charge", color: '#FFC23D',
             lessons: [
-              { id: "net-sdn", title: "Software-defined networking", mins: 7, icon: "🎛️", ready: false },
-              { id: "net-anycast", title: "Anycast: one address, many places", mins: 6, icon: "📡", ready: false },
-              { id: "net-datacenter", title: "Data centre networks", mins: 7, icon: "🏗️", ready: false },
+              { id: "net-sdn", title: "Software-defined networking", mins: 7, icon: "🎛️", ready: true },
+              { id: "net-anycast", title: "Anycast: one address, many places", mins: 6, icon: "📡", ready: true },
+              { id: "net-datacenter", title: "Data centre networks", mins: 7, icon: "🏗️", ready: true },
             ],
           },
           {
             title: "Deep TCP", sub: "Sharing the road", color: '#1FBF9A',
             lessons: [
-              { id: "net-congestion", title: "Congestion control", mins: 8, icon: "🚦", ready: false },
-              { id: "net-packet-capture", title: "Seeing packets: capture and Wireshark", mins: 7, icon: "🔬", ready: false },
+              { id: "net-congestion", title: "Congestion control", mins: 8, icon: "🚦", ready: true },
+              { id: "net-packet-capture", title: "Seeing packets: capture and Wireshark", mins: 7, icon: "🔬", ready: true },
             ],
           },
           {
             title: "Put it together", sub: "Real designs", color: '#8B6CFF',
             lessons: [
-              { id: "net-design-office", title: "Design a company network", mins: 8, icon: "🏢", ready: false },
-              { id: "net-careers", title: "Certifications and next steps", mins: 6, icon: "🎓", ready: false },
+              { id: "net-design-office", title: "Design a company network", mins: 8, icon: "🏢", ready: true },
+              { id: "net-careers", title: "Certifications and next steps", mins: 6, icon: "🎓", ready: true },
             ],
           },
         ],

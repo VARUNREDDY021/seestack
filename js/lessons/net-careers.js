@@ -146,9 +146,9 @@ export default {
     },
   ],
   quiz: [
-    { q: 'You’ll work with many brands of equipment and want to prove broad basics. Which fits first?', options: ['CCIE', 'CompTIA Network+', 'CCNP Enterprise', 'No certificate can'], answer: 1, why: '[[Network+|network-plus]] is vendor-neutral: it covers networking regardless of the equipment’s maker.' },
-    { q: 'You plan to sit the CCNA in March 2027. Which version will it be?', options: ['v2.0', 'v1.1', 'v1.0', 'There are no versions'], answer: 0, why: 'v1.1’s last test day is 2 February 2027; v2.0 starts on 3 February 2027.' },
-    { q: 'What must you hold before you can book the CCNA?', options: ['A university degree', 'CCNP first', 'Nothing formal: there are no prerequisites', 'Network+ first'], answer: 2, why: 'Cisco lists no formal prerequisites for the [[CCNA|ccna]], though practice helps a lot.' },
+    { q: 'You’ll work with many brands of equipment and want to prove broad basics. Which fits first?', options: ['CCIE', 'CCNP Enterprise', 'CompTIA Network+', 'No certificate can'], answer: 2, why: '[[Network+|network-plus]] is vendor-neutral: it covers networking regardless of the equipment’s maker.' },
+    { q: 'You plan to sit the CCNA in March 2027. Which version will it be?', options: ['v1.1', 'v2.0', 'v1.0', 'There are no versions'], answer: 1, why: 'v1.1’s last test day is 2 February 2027; v2.0 starts on 3 February 2027.' },
+    { q: 'What must you hold before you can book the CCNA?', options: ['Nothing formal: there are no prerequisites', 'CCNP first', 'A university degree', 'Network+ first'], answer: 0, why: 'Cisco lists no formal prerequisites for the [[CCNA|ccna]], though practice helps a lot.' },
     { q: 'You passed Network+ in June 2026 and do nothing more. When does it expire?', options: ['Never', 'June 2027', 'December 2026', 'June 2029'], answer: 3, why: 'Network+ is good for three years from the day you pass, unless you renew it.' },
   ],
   recap: '<b>Certifications</b> are signposts: <b>Network+</b> is vendor-neutral, <b>CCNA</b> is Cisco’s first big step on the CCST → CCNA → CCNP → CCIE ladder. Practise in a <b>home lab</b>, and check exam pages: facts here are <b>as of December 2026</b>.',

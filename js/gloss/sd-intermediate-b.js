@@ -14,4 +14,13 @@ export default {
   'fixed-window': { term: 'Fixed window', def: 'A rate limit that counts requests in set blocks of time, such as each clock minute, and resets to zero at the start of each.' },
   'sliding-window': { term: 'Sliding window', def: 'A rate limit that always counts requests over the most recent stretch of time, such as the last 60 seconds.' },
   'retry-after': { term: 'Retry-After', def: 'An HTTP header that tells the client how long to wait before trying again, in seconds or as a date.', eg: 'Retry-After: 120' },
+  'cap-theorem': { term: 'CAP theorem', def: 'A proof that when the network between servers splits, a system can’t guarantee both consistency and availability. It must favour one.' },
+  'cap-consistency': { term: 'Consistency (in CAP)', def: 'Every read sees the most recent write, as if there were only one copy of the data.' },
+  'cap-availability': { term: 'Availability (in CAP)', def: 'Every request sent to a working server eventually gets a real answer, not an error.' },
+  'network-partition': { term: 'Network partition', def: 'When the network between servers loses or delays messages, splitting them into groups that can’t reach each other.' },
+  pacelc: { term: 'PACELC', def: 'An extension of CAP: if there’s a Partition, choose Availability or Consistency; Else, choose Latency or Consistency.' },
+  monolith: { term: 'Monolith', def: 'An application built, deployed and run as one single unit, even if it does many jobs.' },
+  microservice: { term: 'Microservice', def: 'A small service that does one business job, runs on its own, usually keeps its own data, and can be deployed by itself.' },
+  'modular-monolith': { term: 'Modular monolith', def: 'One application deployed as a single unit, but built from modules with strong boundaries that only talk through clear interfaces.' },
+  'conways-law': { term: 'Conway’s law', def: 'The observation that a system’s design tends to copy how the people who build it are organised and communicate.' },
 };
