@@ -532,7 +532,7 @@ export const TOPICS = [
     blurb: "Package apps into containers and run them anywhere, at any size.",
     color: '#1FBF9A',
     tint: '#D8F6EE',
-    live: false,
+    live: true,
     levels: [
       {
         id: 'beginner', title: "Beginner", subtitle: "Docker from zero",
@@ -541,25 +541,25 @@ export const TOPICS = [
           {
             title: "Why containers", sub: "“It works on my machine”", color: '#FF6F59',
             lessons: [
-              { id: "ct-why", title: "Why containers?", mins: 5, icon: "📦", ready: false },
-              { id: "ct-vs-vm", title: "Containers vs virtual machines", mins: 6, icon: "🆚", ready: false },
+              { id: "ct-why", title: "Why containers?", mins: 5, icon: "📦", ready: true },
+              { id: "ct-vs-vm", title: "Containers vs virtual machines", mins: 6, icon: "🆚", ready: true },
             ],
           },
           {
             title: "Images", sub: "Recipes and meals", color: '#FFC23D',
             lessons: [
-              { id: "ct-images", title: "Images and containers", mins: 6, icon: "🖼️", ready: false },
-              { id: "ct-run", title: "docker run: your first container", mins: 6, icon: "▶️", ready: false },
-              { id: "ct-dockerfile", title: "Writing a Dockerfile", mins: 7, icon: "📝", ready: false },
-              { id: "ct-layers", title: "Layers and the build cache", mins: 6, icon: "🥞", ready: false },
+              { id: "ct-images", title: "Images and containers", mins: 6, icon: "🖼️", ready: true },
+              { id: "ct-run", title: "docker run: your first container", mins: 6, icon: "▶️", ready: true },
+              { id: "ct-dockerfile", title: "Writing a Dockerfile", mins: 7, icon: "📝", ready: true },
+              { id: "ct-layers", title: "Layers and the build cache", mins: 6, icon: "🥞", ready: true },
             ],
           },
           {
             title: "Sharing and connecting", sub: "Out into the world", color: '#1FBF9A',
             lessons: [
-              { id: "ct-registries", title: "Registries: sharing images", mins: 5, icon: "🏪", ready: false },
-              { id: "ct-ports-volumes", title: "Ports and volumes", mins: 6, icon: "🔌", ready: false },
-              { id: "ct-compose", title: "Docker Compose: many containers", mins: 7, icon: "🎼", ready: false },
+              { id: "ct-registries", title: "Registries: sharing images", mins: 5, icon: "🏪", ready: true },
+              { id: "ct-ports-volumes", title: "Ports and volumes", mins: 6, icon: "🔌", ready: true },
+              { id: "ct-compose", title: "Docker Compose: many containers", mins: 7, icon: "🎼", ready: true },
             ],
           },
         ],
@@ -571,25 +571,25 @@ export const TOPICS = [
           {
             title: "Why Kubernetes", sub: "The ship’s captain", color: '#FF6F59',
             lessons: [
-              { id: "ct-why-k8s", title: "Why Kubernetes?", mins: 6, icon: "☸️", ready: false },
-              { id: "ct-cluster", title: "Inside a cluster", mins: 7, icon: "🏙️", ready: false },
+              { id: "ct-why-k8s", title: "Why Kubernetes?", mins: 6, icon: "☸️", ready: true },
+              { id: "ct-cluster", title: "Inside a cluster", mins: 7, icon: "🏙️", ready: true },
             ],
           },
           {
             title: "Running apps", sub: "Pods and deployments", color: '#FFC23D',
             lessons: [
-              { id: "ct-pods", title: "Pods", mins: 6, icon: "🫛", ready: false },
-              { id: "ct-deployments", title: "Deployments and ReplicaSets", mins: 7, icon: "🔁", ready: false },
-              { id: "ct-probes", title: "Health checks: probes", mins: 6, icon: "🩺", ready: false },
+              { id: "ct-pods", title: "Pods", mins: 6, icon: "🫛", ready: true },
+              { id: "ct-deployments", title: "Deployments and ReplicaSets", mins: 7, icon: "🔁", ready: true },
+              { id: "ct-probes", title: "Health checks: probes", mins: 6, icon: "🩺", ready: true },
             ],
           },
           {
             title: "Connecting and configuring", sub: "Services and settings", color: '#1FBF9A',
             lessons: [
-              { id: "ct-services", title: "Services: a steady address", mins: 7, icon: "📞", ready: false },
-              { id: "ct-config", title: "ConfigMaps and Secrets", mins: 6, icon: "🗝️", ready: false },
-              { id: "ct-namespaces", title: "Namespaces and labels", mins: 6, icon: "🏷️", ready: false },
-              { id: "ct-kubectl", title: "kubectl and YAML", mins: 7, icon: "⌨️", ready: false },
+              { id: "ct-services", title: "Services: a steady address", mins: 7, icon: "📞", ready: true },
+              { id: "ct-config", title: "ConfigMaps and Secrets", mins: 6, icon: "🗝️", ready: true },
+              { id: "ct-namespaces", title: "Namespaces and labels", mins: 6, icon: "🏷️", ready: true },
+              { id: "ct-kubectl", title: "kubectl and YAML", mins: 7, icon: "⌨️", ready: true },
             ],
           },
         ],
@@ -601,30 +601,30 @@ export const TOPICS = [
           {
             title: "Traffic and storage", sub: "In and kept", color: '#FF6F59',
             lessons: [
-              { id: "ct-ingress", title: "Ingress and Gateway API", mins: 7, icon: "🚪", ready: false },
-              { id: "ct-storage", title: "Persistent volumes", mins: 7, icon: "💾", ready: false },
+              { id: "ct-ingress", title: "Ingress and Gateway API", mins: 7, icon: "🚪", ready: true },
+              { id: "ct-storage", title: "Persistent volumes", mins: 7, icon: "💾", ready: true },
             ],
           },
           {
             title: "Size and speed", sub: "Resources and scaling", color: '#FFC23D',
             lessons: [
-              { id: "ct-resources", title: "Requests and limits", mins: 7, icon: "📏", ready: false },
-              { id: "ct-autoscaling", title: "Autoscaling", mins: 7, icon: "📈", ready: false },
+              { id: "ct-resources", title: "Requests and limits", mins: 7, icon: "📏", ready: true },
+              { id: "ct-autoscaling", title: "Autoscaling", mins: 7, icon: "📈", ready: true },
             ],
           },
           {
             title: "Change safely", sub: "Updates and workloads", color: '#1FBF9A',
             lessons: [
-              { id: "ct-rollouts", title: "Rolling updates and rollbacks", mins: 6, icon: "🔄", ready: false },
-              { id: "ct-workloads", title: "StatefulSets, DaemonSets and Jobs", mins: 7, icon: "🧰", ready: false },
-              { id: "ct-helm", title: "Helm: packages for Kubernetes", mins: 6, icon: "⛵", ready: false },
+              { id: "ct-rollouts", title: "Rolling updates and rollbacks", mins: 6, icon: "🔄", ready: true },
+              { id: "ct-workloads", title: "StatefulSets, DaemonSets and Jobs", mins: 7, icon: "🧰", ready: true },
+              { id: "ct-helm", title: "Helm: packages for Kubernetes", mins: 6, icon: "⛵", ready: true },
             ],
           },
           {
             title: "Network and security", sub: "Who talks to whom", color: '#8B6CFF',
             lessons: [
-              { id: "ct-networking", title: "Pod networking and network policies", mins: 7, icon: "🕸️", ready: false },
-              { id: "ct-rbac", title: "RBAC and pod security", mins: 7, icon: "🛡️", ready: false },
+              { id: "ct-networking", title: "Pod networking and network policies", mins: 7, icon: "🕸️", ready: true },
+              { id: "ct-rbac", title: "RBAC and pod security", mins: 7, icon: "🛡️", ready: true },
             ],
           },
         ],
@@ -636,30 +636,30 @@ export const TOPICS = [
           {
             title: "Extending Kubernetes", sub: "Teach it new tricks", color: '#FF6F59',
             lessons: [
-              { id: "ct-operators", title: "Operators and custom resources", mins: 8, icon: "🧑‍🔧", ready: false },
-              { id: "ct-scheduling", title: "The scheduler: affinity and taints", mins: 7, icon: "🧲", ready: false },
+              { id: "ct-operators", title: "Operators and custom resources", mins: 8, icon: "🧑‍🔧", ready: true },
+              { id: "ct-scheduling", title: "The scheduler: affinity and taints", mins: 7, icon: "🧲", ready: true },
             ],
           },
           {
             title: "Run it well", sub: "Delivery and visibility", color: '#FFC23D',
             lessons: [
-              { id: "ct-gitops", title: "GitOps", mins: 7, icon: "🔃", ready: false },
-              { id: "ct-mesh", title: "Service mesh", mins: 7, icon: "🕸️", ready: false },
-              { id: "ct-observability", title: "Observability: Prometheus and friends", mins: 7, icon: "📊", ready: false },
+              { id: "ct-gitops", title: "GitOps", mins: 7, icon: "🔃", ready: true },
+              { id: "ct-mesh", title: "Service mesh", mins: 7, icon: "🕸️", ready: true },
+              { id: "ct-observability", title: "Observability: Prometheus and friends", mins: 7, icon: "📊", ready: true },
             ],
           },
           {
             title: "Safe and affordable", sub: "Trust and money", color: '#1FBF9A',
             lessons: [
-              { id: "ct-supply-chain", title: "Image security and supply chain", mins: 7, icon: "🔏", ready: false },
-              { id: "ct-cost", title: "Kubernetes cost", mins: 6, icon: "💰", ready: false },
-              { id: "ct-multicluster", title: "Many clusters", mins: 6, icon: "🌐", ready: false },
+              { id: "ct-supply-chain", title: "Image security and supply chain", mins: 7, icon: "🔏", ready: true },
+              { id: "ct-cost", title: "Kubernetes cost", mins: 6, icon: "💰", ready: true },
+              { id: "ct-multicluster", title: "Many clusters", mins: 6, icon: "🌐", ready: true },
             ],
           },
           {
             title: "Next steps", sub: "Certificates", color: '#8B6CFF',
             lessons: [
-              { id: "ct-careers", title: "CKA, CKAD, CKS and next steps", mins: 6, icon: "🎓", ready: false },
+              { id: "ct-careers", title: "CKA, CKAD, CKS and next steps", mins: 6, icon: "🎓", ready: true },
             ],
           },
         ],

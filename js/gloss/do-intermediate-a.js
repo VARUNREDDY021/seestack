@@ -1,3 +1,20 @@
 // Glossary terms added by the do intermediate lessons (part a). Same format as js/glossary.js.
 export default {
+  'ci-event': { term: 'Event (CI)', def: 'Something that happens in a repository and starts a pipeline run.', eg: 'a push, a pull request, a schedule' },
+  'ci-job': { term: 'Job (CI)', def: 'A group of steps in a pipeline that run in order on the same machine.', eg: 'a “test” job that installs packages and runs the tests' },
+  'ci-runner': { term: 'Runner', def: 'The machine that carries out a pipeline’s jobs. It can be hosted by the CI service or by you.' },
+  'continuous-delivery': { term: 'Continuous delivery', def: 'Keeping software ready to release to production at any time, so going live is a choice a person makes, often with one button.' },
+  'continuous-deployment': { term: 'Continuous deployment', def: 'Sending every change that passes the pipeline to production automatically, with no person approving it.' },
+  'artifact-promotion': { term: 'Promotion (of a build)', def: 'Moving the exact same tested build, such as a container image, from one environment to the next instead of building it again.', eg: 'staging → production' },
+  'terraform-provider': { term: 'Provider (Terraform)', def: 'A plugin that lets Terraform create and change things on one platform, such as AWS, Azure or GitHub.' },
+  'terraform-state': { term: 'Terraform state', def: 'Terraform’s record of what it has built, linking each resource in your files to a real object. Stored in terraform.tfstate by default.' },
+  'state-locking': { term: 'State locking', def: 'Stopping two people or pipelines from changing the same Terraform state at the same moment.' },
+  opentofu: { term: 'OpenTofu', def: 'An open-source fork of Terraform, hosted by the Linux Foundation, made after Terraform moved to the Business Source License.' },
+  'config-management': { term: 'Configuration management', def: 'Describing in files how servers should be set up (packages, config files, running services) and using a tool to make every server match.', eg: 'Ansible, Puppet' },
+  'push-model': { term: 'Push model', def: 'A central machine connects out to each server and applies changes when someone runs it.', eg: 'Ansible over SSH' },
+  'pull-model': { term: 'Pull model', def: 'An agent on each server regularly asks a central server how it should look, then applies that itself.', eg: 'Puppet agent' },
+  puppet: { term: 'Puppet', def: 'A configuration management tool where an agent on each server fetches a catalog from a primary server and applies it, every 30 minutes by default.' },
+  'check-mode': { term: 'Check mode', def: 'Ansible’s dry run: it reports what a playbook would change without changing anything.', eg: 'ansible-playbook --check site.yml' },
+  'mutable-infrastructure': { term: 'Mutable infrastructure', def: 'Servers that are updated in place, changing the same machine over time.' },
+  'immutable-infrastructure': { term: 'Immutable infrastructure', def: 'Servers that are never changed after they are built. To update, you build a new one and retire the old one.' },
 };

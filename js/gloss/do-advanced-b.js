@@ -1,3 +1,22 @@
 // Glossary terms added by the do advanced lessons (part b). Same format as js/glossary.js.
 export default {
+  incident: { term: 'Incident', def: 'An unplanned problem with a service that needs an organised response, such as an outage customers can see.' },
+  'incident-commander': { term: 'Incident commander (IC)', def: 'The person who leads an incident response: keeps the big picture, gives out roles and does any job nobody else has been given.' },
+  'ops-lead': { term: 'Operations lead (OL)', def: 'During an incident, the person (or small team) who actually changes the system to fix it. Ideally nobody else changes it.' },
+  'comms-lead': { term: 'Communications lead (CL)', def: 'During an incident, the person who sends regular updates to the team, managers and customers.' },
+  mitigation: { term: 'Mitigation', def: 'An action that stops or reduces the harm of a problem, even before you know exactly what caused it.', eg: 'rolling back the last release' },
+  postmortem: { term: 'Postmortem', def: 'A written record of an incident: its impact, what was done to fix it, its causes and the follow-up actions that stop it happening again.' },
+  blameless: { term: 'Blameless', def: 'Looking for what in the system and process let a problem happen, instead of looking for a person to punish.' },
+  'action-item': { term: 'Action item', def: 'A follow-up task from a postmortem, with one owner, a priority and a clear “done” state, tracked like a bug.' },
+  'root-cause': { term: 'Root cause', def: 'A deep reason a problem happened. Fixing it should stop the same kind of problem coming back. Often there is more than one.' },
+  'steady-state': { term: 'Steady state', def: 'A measurable output that shows a system is behaving normally, such as successful requests per second.' },
+  'fault-injection': { term: 'Fault injection', def: 'Causing a failure on purpose, such as stopping a server or slowing the network, to see how a system copes.' },
+  'stop-condition': { term: 'Stop condition', def: 'A limit that ends a chaos experiment at once if things get too bad, often an alarm on a key metric.' },
+  devsecops: { term: 'DevSecOps', def: 'Putting security into DevOps: running security checks inside the everyday build-and-release pipeline, not only at the end.' },
+  'shift-left': { term: 'Shift left', def: 'Doing checks earlier in the work (further “left” on a timeline), so problems are found when they are smaller and cheaper to fix.' },
+  sast: { term: 'SAST', def: 'Static Application Security Testing: tools that read source code, without running it, to find security flaws such as SQL injection.' },
+  dast: { term: 'DAST', def: 'Dynamic Application Security Testing: tools that attack a running app from the outside, without its source code, to find weaknesses.' },
+  sca: { term: 'SCA', def: 'Software Composition Analysis: checking the third-party packages your code depends on for known vulnerabilities.' },
+  'secret-scanning': { term: 'Secret scanning', def: 'Automatically searching code and its history for leaked passwords, keys and tokens.' },
+  'push-protection': { term: 'Push protection', def: 'A GitHub feature that blocks a push containing a secret before it reaches the repository.' },
 };

@@ -8,7 +8,7 @@ export default {
   'k8s-namespace': { term: 'Namespace (Kubernetes)', def: 'A named section of a Kubernetes cluster. Names must be unique inside one namespace, but can repeat in another.', eg: 'default, kube-system' },
   configmap: { term: 'ConfigMap', def: 'A Kubernetes object that holds plain, non-secret settings as keys and values, for pods to read.', eg: 'LOG_LEVEL: info' },
   'k8s-secret': { term: 'Secret (Kubernetes)', def: 'A Kubernetes object for small pieces of sensitive data, like a password or token. By default it is only base64-encoded, not encrypted.' },
-  base64: { term: 'Base64', def: 'A way of writing any data using only letters, digits, + and /. Anyone can turn it back: it hides nothing.', eg: 'admin → YWRtaW4=' },
+  base64: { term: 'Base64', def: 'A way of writing any data using only letters, digits, + and / (with = as padding). Anyone can turn it back: it hides nothing.', eg: 'admin → YWRtaW4=' },
   'encryption-at-rest': { term: 'Encryption at rest', def: 'Scrambling data while it sits in storage, so someone who copies the disk or database cannot read it without the key.' },
   kubectl: { term: 'kubectl', def: 'The command-line tool for talking to a Kubernetes cluster: create, look at, change and delete things.', eg: 'kubectl get pods' },
   manifest: { term: 'Manifest', def: 'A file, usually YAML, that describes a Kubernetes object you want: its kind, name and settings.' },

@@ -1,3 +1,20 @@
 // Glossary terms added by the do advanced lessons (part a). Same format as js/glossary.js.
 export default {
+  'trunk-based-development': { term: 'Trunk-based development', def: 'A way of working where everyone merges small changes into one shared main branch, the trunk, at least once a day.' },
+  trunk: { term: 'Trunk', def: 'The one shared main branch that a team merges into. In Git it is usually called main.' },
+  'feature-branch': { term: 'Feature branch', def: 'A separate branch where one piece of work is built before it is merged. Trouble starts when it lives for days or weeks.' },
+  'branch-by-abstraction': { term: 'Branch by abstraction', def: 'Making a big change inside the trunk step by step: put a stable “middle layer” in front of the old code, build the new code behind it, then swap.' },
+  'release-branch': { term: 'Release branch', def: 'A branch cut from the trunk for one release, so fixes can be added to it. In trunk-based teams it is optional and deleted later.' },
+  'blue-green': { term: 'Blue/green deployment', def: 'Running two identical production environments. One serves users; the new version goes to the other, and a router switches all traffic across at once.' },
+  'self-heal': { term: 'Self-heal', def: 'An Argo CD option: if someone changes the cluster by hand, Argo CD puts it back to match Git.' },
+  sre: { term: 'Site reliability engineering (SRE)', def: 'Google’s way of running services with engineering: measure reliability, set targets, and automate the work.' },
+  sli: { term: 'Service level indicator (SLI)', def: 'A number that measures one part of how well a service works, often good events divided by all valid events.', eg: '99.95% of requests succeeded today.' },
+  sla: { term: 'Service level agreement (SLA)', def: 'A promise to customers with consequences, such as a refund, if the service misses its targets.' },
+  'error-budget-policy': { term: 'Error budget policy', def: 'A written, agreed plan saying what a team does when the error budget runs out, for example pausing feature releases.' },
+  'change-lead-time': { term: 'Change lead time', def: 'How long a change takes to go from committed in version control to running in production.' },
+  'deployment-frequency': { term: 'Deployment frequency', def: 'How many deployments a team makes in a period, or the time between them.' },
+  'change-fail-rate': { term: 'Change fail rate', def: 'The share of deployments that need immediate fixing right after they go out.' },
+  'failed-deployment-recovery-time': { term: 'Failed deployment recovery time', def: 'How long it takes to recover from a deployment that failed and needed immediate fixing.' },
+  'deployment-rework-rate': { term: 'Deployment rework rate', def: 'The share of deployments that were unplanned and only happened because of a problem in production.' },
+  'goodharts-law': { term: 'Goodhart’s law', def: 'When a measure becomes a target, people start gaming it, so it stops being a good measure.' },
 };

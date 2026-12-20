@@ -12,4 +12,12 @@ export default {
   reconcile: { term: 'Reconcile', def: 'To compare the real state with the desired state and change things until they match. Controllers do this again and again.' },
   'argo-cd': { term: 'Argo CD', def: 'A GitOps tool for Kubernetes. It runs in the cluster, compares the live state with the state in Git, and syncs them.' },
   'flux-cd': { term: 'Flux', def: 'A GitOps toolkit for Kubernetes made of several controllers that fetch desired state from sources such as Git and apply it on an interval.' },
+  'service-mesh': { term: 'Service mesh', def: 'A layer of proxies beside your services, run by a control plane, that adds encryption, retries, traffic control and telemetry without changing app code.', eg: 'Istio, Linkerd' },
+  mtls: { term: 'mTLS (mutual TLS)', def: 'TLS where both sides show a certificate and check each other, so each knows who it is talking to, and the traffic is encrypted.' },
+  prometheus: { term: 'Prometheus', def: 'An open-source monitoring system that pulls metrics from apps over HTTP, stores them as time series and raises alerts.' },
+  'time-series': { term: 'Time series', def: 'A list of values for one thing measured over time. In Prometheus it is named by a metric name plus its labels.', eg: 'http_requests_total{code="500"}' },
+  promql: { term: 'PromQL', def: 'The query language of Prometheus, used to select, combine and calculate with time series.', eg: 'rate(http_requests_total[5m])' },
+  grafana: { term: 'Grafana', def: 'A tool for dashboards: panels of graphs and numbers, each filled by a query to a data source such as Prometheus.' },
+  alertmanager: { term: 'Alertmanager', def: 'The part of the Prometheus system that receives alerts and sends them on to people, for example by email or a paging app.' },
+  opentelemetry: { term: 'OpenTelemetry (OTel)', def: 'A vendor-neutral set of APIs, SDKs and a Collector for creating and sending traces, metrics and logs to the back ends you choose.' },
 };

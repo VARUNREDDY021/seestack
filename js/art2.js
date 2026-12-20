@@ -31,7 +31,7 @@ export function terminal(lines = [], { w = 220, h = 120, title = 'terminal', siz
   <path d="M0 12 a12 12 0 0 1 12 -12 h${w - 24} a12 12 0 0 1 12 12 v8 h-${w}z" fill="${lit('#2B3160')}"/>
   ${shine(12, 1.2, w - 12)}
   <circle cx="13" cy="10.5" r="3.6" fill="#FF6F59"/><circle cx="25" cy="10.5" r="3.6" fill="#FFC23D"/><circle cx="37" cy="10.5" r="3.6" fill="#1FBF9A"/>
-  <text x="${w / 2}" y="14" text-anchor="middle" font-size="8.5" font-weight="700" fill="#A9B2E6" ${MONO}>${esc(title)}</text>
+  <text x="${w / 2}" y="14.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#A9B2E6" ${MONO}>${esc(title)}</text>
   ${rows}
   ${cursor && cy < h - 6 ? `<rect x="12" y="${cy - size + 1}" width="${size * 0.62}" height="${size + 1}" rx="1" fill="#5BE3B5" class="blink" data-flat=""/>` : ''}`;
 }
@@ -120,7 +120,7 @@ export function container({ color = C.sky, label = '', w = 64 } = {}) {
   for (let x = 8; x < w - 4; x += 7) ribs += `<path d="M${x} 6 V28" stroke="${tone(color, -18)}" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>`;
   return `${shadow(w + 6, w / 2, 35)}<rect width="${w}" height="34" rx="4" fill="${round(color)}"/>
   <rect x="0" y="0" width="${w}" height="4" rx="2" fill="${lit(tone(color, -12))}"/><rect x="0" y="30" width="${w}" height="4" rx="2" fill="${tone(color, -16)}"/>${ribs}
-  ${label ? `<rect x="${w / 2 - (label.length * 3.1 + 6)}" y="11" width="${label.length * 6.2 + 12}" height="13" rx="4" fill="#fff" opacity=".93"/><text x="${w / 2}" y="20.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="${tone(color, -30)}" font-family="DM Sans, sans-serif">${esc(label)}</text>` : ''}`;
+  ${label ? `<rect x="${w / 2 - (label.length * 3.45 + 6)}" y="10.5" width="${label.length * 6.9 + 12}" height="14" rx="4" fill="#fff" opacity=".93"/><text x="${w / 2}" y="21" text-anchor="middle" font-size="9.5" font-weight="800" fill="${tone(color, -30)}" font-family="DM Sans, sans-serif">${esc(label)}</text>` : ''}`;
 }
 
 /** Pod: a rounded capsule around 1–3 small containers, ~ (n*44+16) x 58. */
@@ -128,7 +128,7 @@ export function pod({ n = 1, colors = [C.sky, C.mint, C.coral], label = 'pod' } 
   const w = n * 44 + 16;
   return `${shadow(w + 4, w / 2, 59)}<rect width="${w}" height="58" rx="22" fill="${lit('#F2F5FF')}" stroke="${C.lilac}" stroke-width="2" stroke-dasharray="5 4"/>
   ${[...Array(n)].map((_, i) => `<g transform="translate(${10 + i * 44} 16) scale(.62)">${container({ color: colors[i % colors.length], w: 64 })}</g>`).join('')}
-  <text x="${w / 2}" y="12" text-anchor="middle" font-size="8.5" font-weight="800" fill="${C.lilac}" font-family="DM Sans, sans-serif">${esc(label)}</text>`;
+  <text x="${w / 2}" y="12.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="${C.lilac}" font-family="DM Sans, sans-serif">${esc(label)}</text>`;
 }
 
 /** A ship's helm (generic "orchestrator" symbol), ~44 x 44, slowly turning. */

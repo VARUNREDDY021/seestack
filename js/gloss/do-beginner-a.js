@@ -1,3 +1,23 @@
 // Glossary terms added by the do beginner lessons (part a). Same format as js/glossary.js.
 export default {
+  devops: { term: 'DevOps', def: 'A way of working where the people who build software and the people who run it work as one team, with shared goals, shared practices and lots of automation.' },
+  dora: { term: 'DORA', def: 'A long-running research programme, run by Google Cloud, that studies how software teams deliver and publishes measures of speed and stability.' },
+  outage: { term: 'Outage', def: 'A time when a service is down or not working properly for its users.' },
+  'small-batches': { term: 'Small batches', def: 'Splitting work into small changes that each reach users quickly, so you learn sooner whether each one works.' },
+  'feature-flag': { term: 'Feature flag', def: 'A switch in the code that turns a feature on or off without a new release. It lets unfinished work ship while staying hidden.', eg: 'The new checkout page is in the app, but the flag keeps it off until it is ready.' },
+  'version-control': { term: 'Version control', def: 'A system that records changes to files over time, so you can see what changed, when and by whom, and go back to an earlier version.' },
+  git: { term: 'Git', def: 'A version control system. It saves snapshots of a project, called commits, in a history kept on your own computer.' },
+  repository: { term: 'Repository (repo)', def: 'A project tracked by Git: your files plus the full history of their commits, stored in a hidden .git folder.' },
+  commit: { term: 'Commit', def: 'A saved snapshot of a project in Git, with a short message saying what changed and an ID.', eg: '“Add tea to the menu”' },
+  'staging-area': { term: 'Staging area', def: 'In Git, the changes you have picked to go into your next commit. You put changes there with git add. Also called the index.' },
+  'commit-hash': { term: 'Commit ID (hash)', def: 'The long code Git gives each commit, worked out from its contents. If anything inside changes, the code changes too.', eg: '24b9da6552252987aa493b52f8696cd6d3b00373' },
+  branch: { term: 'Branch', def: 'A named line of work in Git. Underneath, it is a small movable label that points to one commit.' },
+  'git-head': { term: 'HEAD', def: 'Git’s marker for the branch you are on right now.' },
+  merge: { term: 'Merge', def: 'Joining the work from one branch into another.' },
+  'fast-forward': { term: 'Fast-forward merge', def: 'A merge where Git only moves the branch label forward, because the other branch has nothing new of its own.' },
+  'merge-commit': { term: 'Merge commit', def: 'A commit with two parents. Git makes one to join two branches whose work went different ways.' },
+  'merge-conflict': { term: 'Merge conflict', def: 'When two branches changed the same part of a file in different ways, so Git stops and asks a person to choose.' },
+  diff: { term: 'Diff', def: 'A view of exactly which lines were added or removed between two versions of a file.' },
+  'pull-request': { term: 'Pull request', def: 'A proposal to merge the changes on one branch into another. Teammates can see the changes, discuss them and review them first.' },
+  'code-review': { term: 'Code review', def: 'Another person reading your code changes before they are merged, to catch problems and suggest improvements.' },
 };

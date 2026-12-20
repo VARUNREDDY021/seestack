@@ -1,4 +1,5 @@
 .git
 tools/art2-preview.html
-js/lessons/ct-*.js
 js/lessons/sd-*.js
+js/lessons/do-*.js
+js/lessons/ai-*.js
