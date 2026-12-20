@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>SeeStack · Learn tech by seeing it</title>
+  <meta name="description" content="Free, open-source, visual lessons. Learn cloud computing and AWS from zero, one animated picture at a time." />
+  <meta name="theme-color" content="#FFF7EC" />
+  <meta property="og:title" content="SeeStack · Learn tech by seeing it" />
+  <meta property="og:description" content="Free visual lessons. Start cloud computing & AWS from absolute zero." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seestack.vercel.app/" />
+  <meta property="og:image" content="https://seestack.vercel.app/og.png" />
+  <meta name="twitter:image" content="https://seestack.vercel.app/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app.css?v=6" />
+</head>
+<body>
+  <div id="app" aria-live="polite"></div>
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-backdrop" data-close></div>
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="sheet-grip"></div>
+      <div id="sheet-body"></div>
+      <button class="btn btn-ghost sheet-close" data-close>Got it</button>
+    </div>
+  </div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script type="module" src="js/app.js?v=6"></script>
+</body>
+</html>

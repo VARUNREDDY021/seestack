@@ -1,0 +1,20 @@
+// Glossary terms added by the sd beginner lessons (part a). Same format as js/glossary.js.
+export default {
+  'functional-requirement': { term: 'Functional requirement', def: 'Something a system must do: a feature or behaviour.', eg: 'Users can post a photo.' },
+  'non-functional-requirement': { term: 'Non-functional requirement', def: 'How well a system must work: speed, uptime, safety, cost, room to grow.', eg: '99% of pages load in under 200 ms.' },
+  slo: { term: 'Service level objective (SLO)', def: 'A measurable target for how well a service should work.', eg: '99.9% of requests succeed each month.' },
+  bottleneck: { term: 'Bottleneck', def: 'The one part of a system that limits everything else, like the narrow neck of a bottle.' },
+  rest: { term: 'REST', def: 'A common style for web APIs: every thing has its own address, and HTTP methods say what to do with it.', eg: 'GET /orders/42' },
+  'http-method': { term: 'HTTP method', def: 'The verb at the start of an HTTP request that says what to do: GET reads, POST creates, PUT replaces, PATCH changes part, DELETE removes.' },
+  json: { term: 'JSON', def: 'A plain-text format for data, made of names and values, lists and nested boxes. Most languages can read and write it.', eg: '{ "id": 42, "paid": true }' },
+  graphql: { term: 'GraphQL', def: 'A way to build APIs where the client sends a query to one address and gets back exactly the fields it asked for.' },
+  grpc: { term: 'gRPC', def: 'A way for one program to call a function on another machine, with messages described in Protocol Buffers.' },
+  'primary-key': { term: 'Primary key', def: 'The column (or columns) that uniquely identifies each row in a table.', eg: 'Each student has a unique id.' },
+  'foreign-key': { term: 'Foreign key', def: 'A column whose value must match the primary key of a row in another table, so the link between them stays valid.', eg: 'students.class_id points to classes.id' },
+  join: { term: 'Join', def: 'A SQL query that combines rows from two or more tables, pairing the rows that match.' },
+  schema: { term: 'Schema', def: 'The agreed shape of the data: which fields or columns exist and what type each one is.' },
+  'document-database': { term: 'Document database', def: 'A NoSQL database that stores each record as a JSON-like document, which can hold lists and smaller documents.', eg: 'MongoDB' },
+  'key-value-store': { term: 'Key-value store', def: 'A NoSQL database that stores each value under a unique key and finds it by that key.', eg: 'Redis' },
+  'wide-column-store': { term: 'Wide-column store', def: 'A NoSQL database with tables whose rows can each have different columns.', eg: 'Apache Cassandra' },
+  'graph-database': { term: 'Graph database', def: 'A NoSQL database that stores things (nodes) and the links between them (edges).', eg: 'Neo4j' },
+};

@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../css/app.css">
+<style>body{background:#fff}#g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:10px}.c{border-radius:10px;overflow:hidden;background:linear-gradient(170deg,#DCE8FF,#F4EEFF)}.c svg{display:block;width:100%}</style></head>
+<body><div id="g"></div><script type="module">
+import { svg, at, C, ground } from '../js/art.js';
+import * as A from '../js/art2.js';
+const S = [
+  svg(`${at(20,30,A.terminal(['$ ls -l','notes.txt  photos/','$ cd photos','$ pwd','/home/sam/photos'],{w:230,h:130}))}${at(270,40,A.folder({label:'home'}))}${at(280,120,A.doc({label:'.txt'}))}`),
+  svg(`${ground()}${at(30,150,A.router())}${at(130,180,A.switchBox())}${at(250,60,A.tower())}${at(140,60,A.wifi())}${at(250,180,A.firewall())}${at(40,60,A.packet({label:'IP'}))}${at(80,90,A.envelope())}${at(200,120,A.port(443))}`),
+  svg(`${ground()}${at(20,40,A.container({label:'web'}))}${at(100,40,A.pod({n:2}))}${at(230,30,A.helm())}${at(40,150,A.ship())}${at(230,150,A.robot())}${at(300,150,A.robot({mood:'think',color:C.sky}))}`),
+  svg(`${at(20,20,A.gitGraph([{label:'start'},{label:'fix'},{lane:1,label:'idea',from:1},{lane:1},{label:'merge',merge:3}]))}${at(15,140,A.pipeline([{label:'Build',state:'ok'},{label:'Test',state:'run'},{label:'Deploy',state:'wait'}]))}${at(20,200,A.gauge(.7,{label:'CPU'}))}${at(120,200,A.bell())}${at(180,195,A.stopwatch())}${at(240,195,A.shield())}${at(290,210,A.key())}`),
+  svg(`${at(20,40,A.neuralNet([3,4,4,2],{w:200,h:150}))}${at(240,40,A.core())}${A.token(230,140,'Hello')}${A.token(230,170,'world',{color:C.mint})}${at(240,200,A.queue({n:4,k:2}))}`),
+  svg(`${at(30,30,A.scatter([[.1,.2],[.3,.35],[.5,.4,C.coral],[.7,.8,C.coral],[.9,.7]]))}${A.stat(200,40,'100 ms','one round trip')}${A.stat(200,120,'99.9%','uptime',{color:C.mint})}`),
+];
+document.getElementById('g').innerHTML = S.map(s=>`<div class="c">${s}</div>`).join('');
+document.getAnimations().forEach((a) => { if (a.effect.getTiming().iterations !== Infinity) a.finish(); });
+</script></body></html>

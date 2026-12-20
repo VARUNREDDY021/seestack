@@ -1,0 +1,22 @@
+// Glossary terms added by the sd advanced lessons (part b). Same format as js/glossary.js.
+export default {
+  bucket: { term: 'Bucket', def: 'A container in object storage that holds files (objects). Each file in it has its own unique key.', eg: 'a bucket called user-photos' },
+  metadata: { term: 'Metadata', def: 'Data about data: small facts that describe something, such as a file’s type, size or owner.', eg: 'Content-Type: image/jpeg' },
+  'multipart-upload': { term: 'Multipart upload', def: 'Sending one big file as many smaller parts, often in parallel. A failed part is sent again on its own, then all parts are joined into one file.' },
+  timeout: { term: 'Timeout', def: 'The longest time you will wait for an answer before giving up on a call.', eg: 'give up after 2 seconds' },
+  jitter: { term: 'Jitter', def: 'A random amount added to a wait, so many clients don’t all retry at the same moment.' },
+  'retry-storm': { term: 'Retry storm', def: 'A flood of repeated requests when many callers retry at once. It can keep a struggling service from recovering.' },
+  'cascading-failure': { term: 'Cascading failure', def: 'A failure that spreads: one part breaks, the load moves to the others, and they break too.' },
+  bulkhead: { term: 'Bulkhead', def: 'Keeping separate pools of resources (threads, connections, servers) for different jobs, so one failing job can’t use them all up. Named after the walls inside a ship.' },
+  'graceful-degradation': { term: 'Graceful degradation', def: 'Doing a smaller or simpler job when parts fail or load is too high, instead of failing completely.', eg: 'show the page without reviews' },
+  fallback: { term: 'Fallback', def: 'A plan B answer used when a call fails, such as a cached copy or a simpler default.' },
+  observability: { term: 'Observability', def: 'How well you can tell what a system is doing inside, from the data it gives out: metrics, logs and traces.' },
+  trace: { term: 'Trace', def: 'The full path of one request as it travels through many services, made of spans that share one trace ID.' },
+  span: { term: 'Span', def: 'One timed step inside a trace, such as one call to one service. It has a name, a start time and a duration.' },
+  'structured-log': { term: 'Structured log', def: 'A log line written as named fields with a fixed shape, so computers can search and count it easily.', eg: '{"level":"error","order":"A17"}' },
+  'golden-signals': { term: 'Four golden signals', def: 'Latency, traffic, errors and saturation: the four numbers the Google SRE book says to watch first on a user-facing system.' },
+  percentile: { term: 'Percentile', def: 'The value that a given share of results stay under. The 99th percentile (p99) latency is the time 99% of requests beat.', eg: 'p99 = 800 ms' },
+  saturation: { term: 'Saturation', def: 'How “full” a service is: how much of its scarcest resource (CPU, memory, connections) is in use.' },
+  'back-of-the-envelope': { term: 'Back-of-the-envelope estimate', def: 'A quick, rounded calculation to see roughly how big something is, good enough to guide a design.' },
+  'data-model': { term: 'Data model', def: 'The plan for what data you store and how it is shaped: which tables or records, and which fields each has.' },
+};

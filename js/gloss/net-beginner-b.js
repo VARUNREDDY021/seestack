@@ -1,0 +1,21 @@
+// Glossary terms added by the net beginner lessons (part b). Same format as js/glossary.js.
+export default {
+  'domain-name': { term: 'Domain name', def: 'A human-friendly name for a place on the internet, made of parts split by dots and read right to left.', eg: 'www.example.com' },
+  tld: { term: 'Top-level domain (TLD)', def: 'The last part of a domain name, one step below the root of DNS.', eg: '.com, .org, .in' },
+  'dns-resolver': { term: 'DNS resolver', def: 'A server that looks up names for your devices: it asks the other DNS servers step by step and keeps copies of the answers.' },
+  'authoritative-server': { term: 'Authoritative name server', def: 'A DNS server that holds the official records for a zone, so it can give a final answer or point to the next server down the tree.' },
+  'root-server': { term: 'Root server', def: 'One of the 13 named DNS servers at the very top of the tree. They point resolvers to the right top-level domain servers.' },
+  'well-known-port': { term: 'Well-known port', def: 'A port number from 0 to 1023, kept for common services. IANA calls these System Ports.', eg: '22 for SSH, 443 for HTTPS' },
+  'ephemeral-port': { term: 'Temporary (ephemeral) port', def: 'A short-lived port number your device picks for its own end of a connection, so replies come back to the right app.' },
+  listen: { term: 'Listening', def: 'A program is listening when it waits on a port for new connections.', eg: 'A web server listens on port 443.' },
+  'wi-fi': { term: 'Wi-Fi', def: 'Wireless networking with radio waves, based on the IEEE 802.11 standards. The Wi-Fi Alliance names each generation (Wi-Fi 6, Wi-Fi 7).' },
+  ethernet: { term: 'Ethernet', def: 'The usual way to join devices with cables, defined by the IEEE 802.3 standards.', eg: 'The cable from your laptop to your router.' },
+  'fibre-optic': { term: 'Fibre-optic cable', def: 'A cable with thin glass threads that carry data as pulses of light, over long distances.' },
+  'radio-band': { term: 'Radio band', def: 'A range of radio frequencies. Wi-Fi uses the 2.4 GHz, 5 GHz and 6 GHz bands.' },
+  tcp: { term: 'TCP', def: 'Transmission Control Protocol: sets up a connection with a three-way handshake, then delivers data reliably and in order.' },
+  tls: { term: 'TLS', def: 'Transport Layer Security: the protocol that encrypts a connection and checks the server is who it claims to be. It puts the S in HTTPS.' },
+  http: { term: 'HTTP', def: 'Hypertext Transfer Protocol: the language browsers and web servers use. The browser sends a request; the server sends back a response.' },
+  html: { term: 'HTML', def: 'The text format web pages are written in. It says what is on the page: headings, paragraphs, images, links.' },
+  'status-code': { term: 'Status code', def: 'A three-digit number at the top of every HTTP response that says how it went.', eg: '200 OK, 404 Not Found' },
+  browser: { term: 'Web browser', def: 'The app you use to open websites. It fetches pages and draws them on your screen.', eg: 'Chrome, Safari, Firefox' },
+};

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Scene sheet</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/app.css">
+<style>body{background:#fff}#g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:10px}
+.c{border:1px solid #ddd;border-radius:10px;overflow:hidden;background:linear-gradient(170deg,#DCE8FF,#F4EEFF);position:relative}
+.c b{position:absolute;left:6px;top:4px;font:700 11px sans-serif;background:#fff;padding:1px 5px;border-radius:5px;z-index:2}
+.c svg{display:block;width:100%}
+.c .m{height:360px;position:relative}</style></head>
+<body><div id="g"></div>
+<script type="module">
+import { liveSvg } from '../js/light.js';
+import { TOPICS, lessonsOf } from '../js/courses.js';
+const only = new URLSearchParams(location.search).get('l')?.split(',');
+const g = document.getElementById('g');
+for (const l of TOPICS.flatMap((t) => (t.levels || []).flatMap((x) => lessonsOf(x)))) {
+  if (only ? !only.includes(l.id) : !l.ready) continue;
+  const L = (await import(`../js/lessons/${l.id}.js`)).default;
+  L.steps.forEach((s, i) => {
+    const c = document.createElement('div'); c.className = 'c';
+    c.innerHTML = `<b>${l.id} ${i + 1}</b>`;
+    if (s.scene) c.insertAdjacentHTML('beforeend', s.scene());
+    else { const m = document.createElement('div'); m.className = 'm'; const inner = document.createElement('div'); inner.className = 'stage-html'; m.appendChild(inner); c.appendChild(m); s.mount(inner); inner.querySelectorAll('svg').forEach(liveSvg); }
+    g.appendChild(c);
+  });
+}
+// Jump every one-shot animation to its end, so screenshots show the finished scene.
+document.getAnimations().forEach((a) => { if (a.effect.getTiming().iterations !== Infinity) a.finish(); });
+document.body.dataset.ready = 1;
+</script></body></html>

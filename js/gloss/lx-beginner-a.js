@@ -1,0 +1,23 @@
+// Glossary terms added by the lx beginner lessons (part a). Same format as js/glossary.js.
+export default {
+  kernel: { term: 'Kernel', def: 'The core of an operating system. It shares the processor and memory between programs and talks to the hardware for them.', eg: 'Linux is a kernel.' },
+  distribution: { term: 'Distribution (distro)', def: 'A complete operating system built around the Linux kernel, with a shell, tools, a software installer and often a desktop.', eg: 'Ubuntu, Debian, Fedora' },
+  'open-source': { term: 'Open source', def: 'Software whose code anyone may read, change and share, under the rules of its licence.' },
+  terminal: { term: 'Terminal', def: 'The window program that shows text and sends your typing to the shell.' },
+  shell: { term: 'Shell', def: 'The program that reads the commands you type, runs them and shows the result. On most Linux systems it is bash.' },
+  bash: { term: 'bash', def: 'The most common Linux shell. Its name stands for “Bourne-Again SHell”.' },
+  prompt: { term: 'Prompt', def: 'The text the shell shows when it is ready for your next command, often ending in $.' },
+  command: { term: 'Command', def: 'The first word you type in the shell: the name of the program or built-in action to run.', eg: 'ls, cd, mkdir' },
+  option: { term: 'Option (flag)', def: 'An extra word, usually starting with -, that changes how a command behaves.', eg: 'ls -l' },
+  argument: { term: 'Argument', def: 'A word after the command that tells it what to work on, such as a file or folder name.', eg: 'cd Documents' },
+  directory: { term: 'Directory', def: 'The Linux word for a folder: a container that holds files and other directories.' },
+  'root-directory': { term: 'Root directory ( / )', def: 'The top of the Linux file tree. Every file and folder sits somewhere below it.' },
+  'home-directory': { term: 'Home directory ( ~ )', def: 'Your own folder for your files, usually /home/yourname. The shell lets you write it as ~.' },
+  path: { term: 'Path', def: 'The address of a file or folder: folder names joined by slashes.', eg: '/home/asha/notes.txt' },
+  'absolute-path': { term: 'Absolute path', def: 'A path that starts with / and so begins at the root. It means the same thing from anywhere.', eg: '/etc/hosts' },
+  'relative-path': { term: 'Relative path', def: 'A path that does not start with /. It begins from the folder you are in now.', eg: 'photos/cat.jpg' },
+  fhs: { term: 'Filesystem Hierarchy Standard (FHS)', def: 'A Linux Foundation standard that says which kinds of files go in which top-level folders, such as /etc and /var.' },
+  'working-directory': { term: 'Working directory', def: 'The folder you are “standing in” right now. Relative paths start here. pwd prints it.' },
+  'hidden-file': { term: 'Hidden file', def: 'A file whose name starts with a dot. ls skips it unless you add -a.', eg: '.bashrc' },
+  recursive: { term: 'Recursive (-r)', def: 'Doing the same job on a folder, everything inside it, and everything inside those, all the way down.', eg: 'cp -r, rm -r' },
+};

@@ -1,0 +1,20 @@
+// Glossary terms added by the lx advanced lessons (part a). Same format as js/glossary.js.
+export default {
+  firmware: { term: 'Firmware', def: 'A small program stored on a chip on the motherboard. It runs first at power-on, sets up the hardware and starts a boot loader.', eg: 'UEFI on modern PCs, BIOS on older ones.' },
+  uefi: { term: 'UEFI', def: 'The firmware standard on modern PCs and servers. It starts a boot loader stored as a file on the EFI System Partition. It replaced the older BIOS.' },
+  'boot-loader': { term: 'Boot loader', def: 'The first program the firmware starts. It loads the operating system kernel into memory and hands control to it.', eg: 'GRUB is the most common one on Linux.' },
+  initramfs: { term: 'initramfs', def: 'A small packed set of files the boot loader loads next to the kernel. Its tools find and mount the real root disk, then the system switches to that disk.' },
+  'pid-1': { term: 'PID 1', def: 'The first process the kernel starts, with process ID 1. It starts every other service. On most distributions today it is systemd.' },
+  systemd: { term: 'systemd', def: 'The program that runs as PID 1 on most Linux distributions. It starts, stops and watches services, and also handles logs, timers and mounts.', eg: 'You talk to it with systemctl.' },
+  'systemd-unit': { term: 'Unit (systemd)', def: 'One thing systemd manages, described by a small text file. The name ending says the kind: .service, .timer, .mount, .target and more.', eg: 'nginx.service, backup.timer' },
+  journald: { term: 'journald', def: 'The systemd service that collects log messages from the kernel and from services into one store, the journal. You read it with journalctl.' },
+  'log-level': { term: 'Log level', def: 'How serious a log message is, from 0 (emerg, the system is unusable) to 7 (debug). Lower numbers are more serious.', eg: 'journalctl -p err shows level 3 and below.' },
+  cron: { term: 'cron', def: 'A background program that runs commands at set times, following each user’s crontab.' },
+  crontab: { term: 'crontab', def: 'A cron timetable. Each line has five time fields (minute, hour, day of month, month, day of week) and a command.', eg: '30 2 * * 1 /opt/backup.sh runs at 02:30 every Monday.' },
+  'systemd-timer': { term: 'systemd timer', def: 'A .timer unit that starts a matching .service on a schedule (OnCalendar=) or after a delay. Its jobs log to the journal.', eg: 'backup.timer starts backup.service.' },
+  partition: { term: 'Partition', def: 'A slice of a disk that the system treats as a separate disk. Each one can hold its own filesystem.', eg: '/dev/sda1 is the first partition on the disk /dev/sda.' },
+  'partition-table': { term: 'Partition table', def: 'A small list at the start of a disk that records where each partition begins and ends. GPT is the modern format; MBR is the older one.' },
+  'mount-point': { term: 'Mount point', def: 'The folder where a filesystem is attached to the one big folder tree. Mounting makes the disk’s files appear inside that folder.', eg: 'A data disk mounted at /mnt/data.' },
+  uuid: { term: 'UUID', def: 'A long unique ID. Each filesystem gets one when it is created, so it can be found even if its device name changes.', eg: 'lsblk -f shows it.' },
+  fstab: { term: '/etc/fstab', def: 'The file that lists which filesystems to mount at boot: what, where, type, options, dump and check order.' },
+};
