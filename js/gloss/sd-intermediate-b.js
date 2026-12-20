@@ -8,4 +8,10 @@ export default {
   offset: { term: 'Offset', def: 'In an event log, the position number of an event. Each reader remembers the offset it has reached.' },
   'topic-partition': { term: 'Partition (of a topic)', def: 'One slice of a topic. A big topic is split into several, kept on different servers, so more machines can work at once.' },
   'consumer-group': { term: 'Consumer group', def: 'A team of readers that share a topic’s work: each partition is read by one member of the group at a time.' },
+  'rate-limiting': { term: 'Rate limiting', def: 'Capping how many requests one user or key may send in a given time. Extra requests are refused or made to wait.' },
+  'token-bucket': { term: 'Token bucket', def: 'A rate limit where tokens refill at a steady rate up to a maximum, and each request spends one. Short bursts are allowed.' },
+  'leaky-bucket': { term: 'Leaky bucket', def: 'A rate limit where requests leave at a fixed, steady rate. Extra requests wait, and are refused when the bucket is full.' },
+  'fixed-window': { term: 'Fixed window', def: 'A rate limit that counts requests in set blocks of time, such as each clock minute, and resets to zero at the start of each.' },
+  'sliding-window': { term: 'Sliding window', def: 'A rate limit that always counts requests over the most recent stretch of time, such as the last 60 seconds.' },
+  'retry-after': { term: 'Retry-After', def: 'An HTTP header that tells the client how long to wait before trying again, in seconds or as a date.', eg: 'Retry-After: 120' },
 };

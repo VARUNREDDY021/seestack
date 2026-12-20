@@ -382,7 +382,7 @@ export const TOPICS = [
     blurb: "Files, processes, permissions, the shell and how servers really run.",
     color: '#1B1F3B',
     tint: '#E6E7F0',
-    live: false,
+    live: true,
     levels: [
       {
         id: 'beginner', title: "Beginner", subtitle: "Your first terminal",
@@ -391,30 +391,30 @@ export const TOPICS = [
           {
             title: "Meet Linux", sub: "The system behind the internet", color: '#FF6F59',
             lessons: [
-              { id: "lx-what-is", title: "What is Linux?", mins: 5, icon: "🐧", ready: false },
-              { id: "lx-terminal", title: "Meet the terminal", mins: 5, icon: "⌨️", ready: false },
+              { id: "lx-what-is", title: "What is Linux?", mins: 5, icon: "🐧", ready: true },
+              { id: "lx-terminal", title: "Meet the terminal", mins: 5, icon: "⌨️", ready: true },
             ],
           },
           {
             title: "Files and folders", sub: "The big tree", color: '#FFC23D',
             lessons: [
-              { id: "lx-file-tree", title: "Everything is in one tree", mins: 6, icon: "🌳", ready: false },
-              { id: "lx-navigate", title: "Moving around: pwd, ls, cd", mins: 6, icon: "🧭", ready: false },
-              { id: "lx-file-cmds", title: "Make, copy, move, delete", mins: 6, icon: "📁", ready: false },
-              { id: "lx-read-files", title: "Reading files", mins: 5, icon: "📄", ready: false },
+              { id: "lx-file-tree", title: "Everything is in one tree", mins: 6, icon: "🌳", ready: true },
+              { id: "lx-navigate", title: "Moving around: pwd, ls, cd", mins: 6, icon: "🧭", ready: true },
+              { id: "lx-file-cmds", title: "Make, copy, move, delete", mins: 6, icon: "📁", ready: true },
+              { id: "lx-read-files", title: "Reading files", mins: 5, icon: "📄", ready: true },
             ],
           },
           {
             title: "Who can do what", sub: "Users and permissions", color: '#1FBF9A',
             lessons: [
-              { id: "lx-permissions", title: "Read, write, run", mins: 7, icon: "🔐", ready: false },
-              { id: "lx-sudo", title: "Users, root and sudo", mins: 5, icon: "👑", ready: false },
+              { id: "lx-permissions", title: "Read, write, run", mins: 7, icon: "🔐", ready: true },
+              { id: "lx-sudo", title: "Users, root and sudo", mins: 5, icon: "👑", ready: true },
             ],
           },
           {
             title: "Getting software", sub: "Package managers", color: '#8B6CFF',
             lessons: [
-              { id: "lx-packages", title: "Installing software", mins: 5, icon: "📦", ready: false },
+              { id: "lx-packages", title: "Installing software", mins: 5, icon: "📦", ready: true },
             ],
           },
         ],
@@ -426,30 +426,30 @@ export const TOPICS = [
           {
             title: "Power moves", sub: "Join small tools", color: '#FF6F59',
             lessons: [
-              { id: "lx-pipes", title: "Pipes and redirection", mins: 7, icon: "🚰", ready: false },
-              { id: "lx-grep-find", title: "Finding things: grep and find", mins: 7, icon: "🔍", ready: false },
+              { id: "lx-pipes", title: "Pipes and redirection", mins: 7, icon: "🚰", ready: true },
+              { id: "lx-grep-find", title: "Finding things: grep and find", mins: 7, icon: "🔍", ready: true },
             ],
           },
           {
             title: "Running programs", sub: "Processes and settings", color: '#FFC23D',
             lessons: [
-              { id: "lx-processes", title: "Processes: ps, top, kill", mins: 7, icon: "⚙️", ready: false },
-              { id: "lx-env", title: "Environment variables and PATH", mins: 6, icon: "🧾", ready: false },
+              { id: "lx-processes", title: "Processes: ps, top, kill", mins: 7, icon: "⚙️", ready: true },
+              { id: "lx-env", title: "Environment variables and PATH", mins: 6, icon: "🧾", ready: true },
             ],
           },
           {
             title: "Writing", sub: "Edit and automate", color: '#1FBF9A',
             lessons: [
-              { id: "lx-editors", title: "Editing files: nano and vim", mins: 6, icon: "✍️", ready: false },
-              { id: "lx-scripts", title: "Your first shell script", mins: 7, icon: "📜", ready: false },
+              { id: "lx-editors", title: "Editing files: nano and vim", mins: 6, icon: "✍️", ready: true },
+              { id: "lx-scripts", title: "Your first shell script", mins: 7, icon: "📜", ready: true },
             ],
           },
           {
             title: "Remote and network", sub: "Other machines", color: '#8B6CFF',
             lessons: [
-              { id: "lx-ssh", title: "SSH: remote control", mins: 7, icon: "🔑", ready: false },
-              { id: "lx-net-cmds", title: "Network commands: ip, ss, curl", mins: 6, icon: "🌐", ready: false },
-              { id: "lx-archives", title: "Archives: tar and gzip", mins: 5, icon: "🗜️", ready: false },
+              { id: "lx-ssh", title: "SSH: remote control", mins: 7, icon: "🔑", ready: true },
+              { id: "lx-net-cmds", title: "Network commands: ip, ss, curl", mins: 6, icon: "🌐", ready: true },
+              { id: "lx-archives", title: "Archives: tar and gzip", mins: 5, icon: "🗜️", ready: true },
             ],
           },
         ],
@@ -461,30 +461,30 @@ export const TOPICS = [
           {
             title: "Start-up", sub: "From power to prompt", color: '#FF6F59',
             lessons: [
-              { id: "lx-boot", title: "How Linux boots", mins: 7, icon: "🔋", ready: false },
-              { id: "lx-systemd", title: "systemd and services", mins: 7, icon: "🛠️", ready: false },
+              { id: "lx-boot", title: "How Linux boots", mins: 7, icon: "🔋", ready: true },
+              { id: "lx-systemd", title: "systemd and services", mins: 7, icon: "🛠️", ready: true },
             ],
           },
           {
             title: "Watching", sub: "Logs and schedules", color: '#FFC23D',
             lessons: [
-              { id: "lx-logs", title: "Logs and journalctl", mins: 6, icon: "📓", ready: false },
-              { id: "lx-cron", title: "Scheduling jobs: cron and timers", mins: 6, icon: "⏰", ready: false },
+              { id: "lx-logs", title: "Logs and journalctl", mins: 6, icon: "📓", ready: true },
+              { id: "lx-cron", title: "Scheduling jobs: cron and timers", mins: 6, icon: "⏰", ready: true },
             ],
           },
           {
             title: "Storage and memory", sub: "Where data lives", color: '#1FBF9A',
             lessons: [
-              { id: "lx-disks", title: "Disks, partitions and mounts", mins: 7, icon: "💽", ready: false },
-              { id: "lx-inodes", title: "Filesystems and inodes", mins: 6, icon: "🗂️", ready: false },
-              { id: "lx-memory", title: "Memory, swap and the OOM killer", mins: 7, icon: "🧠", ready: false },
+              { id: "lx-disks", title: "Disks, partitions and mounts", mins: 7, icon: "💽", ready: true },
+              { id: "lx-inodes", title: "Filesystems and inodes", mins: 6, icon: "🗂️", ready: true },
+              { id: "lx-memory", title: "Memory, swap and the OOM killer", mins: 7, icon: "🧠", ready: true },
             ],
           },
           {
             title: "Scripting", sub: "Serious scripts", color: '#8B6CFF',
             lessons: [
-              { id: "lx-bash-pro", title: "Bash: ifs, loops and exit codes", mins: 8, icon: "🔁", ready: false },
-              { id: "lx-text-tools", title: "Text tools: sed, awk, sort, cut", mins: 7, icon: "✂️", ready: false },
+              { id: "lx-bash-pro", title: "Bash: ifs, loops and exit codes", mins: 8, icon: "🔁", ready: true },
+              { id: "lx-text-tools", title: "Text tools: sed, awk, sort, cut", mins: 7, icon: "✂️", ready: true },
             ],
           },
         ],
@@ -496,30 +496,30 @@ export const TOPICS = [
           {
             title: "Under the hood", sub: "Kernel and isolation", color: '#FF6F59',
             lessons: [
-              { id: "lx-kernel", title: "Kernel, system calls and user space", mins: 8, icon: "🧬", ready: false },
-              { id: "lx-namespaces", title: "Namespaces and cgroups", mins: 8, icon: "🧱", ready: false },
+              { id: "lx-kernel", title: "Kernel, system calls and user space", mins: 8, icon: "🧬", ready: true },
+              { id: "lx-namespaces", title: "Namespaces and cgroups", mins: 8, icon: "🧱", ready: true },
             ],
           },
           {
             title: "Locking down", sub: "Security", color: '#FFC23D',
             lessons: [
-              { id: "lx-hardening", title: "Hardening a server", mins: 7, icon: "🛡️", ready: false },
-              { id: "lx-mac-security", title: "SELinux and AppArmor", mins: 7, icon: "🚧", ready: false },
+              { id: "lx-hardening", title: "Hardening a server", mins: 7, icon: "🛡️", ready: true },
+              { id: "lx-mac-security", title: "SELinux and AppArmor", mins: 7, icon: "🚧", ready: true },
             ],
           },
           {
             title: "Fast and fixed", sub: "Performance and incidents", color: '#1FBF9A',
             lessons: [
-              { id: "lx-performance", title: "Finding slowness", mins: 8, icon: "🏎️", ready: false },
-              { id: "lx-incident", title: "Real incident: the disk is full", mins: 7, icon: "🚨", ready: false },
+              { id: "lx-performance", title: "Finding slowness", mins: 8, icon: "🏎️", ready: true },
+              { id: "lx-incident", title: "Real incident: the disk is full", mins: 7, icon: "🚨", ready: true },
             ],
           },
           {
             title: "At scale", sub: "Many machines", color: '#8B6CFF',
             lessons: [
-              { id: "lx-ansible", title: "Managing many servers: Ansible", mins: 7, icon: "🤖", ready: false },
-              { id: "lx-distros", title: "Distros and long-term support", mins: 6, icon: "🗃️", ready: false },
-              { id: "lx-careers", title: "Certifications and next steps", mins: 6, icon: "🎓", ready: false },
+              { id: "lx-ansible", title: "Managing many servers: Ansible", mins: 7, icon: "🤖", ready: true },
+              { id: "lx-distros", title: "Distros and long-term support", mins: 6, icon: "🗃️", ready: true },
+              { id: "lx-careers", title: "Certifications and next steps", mins: 6, icon: "🎓", ready: true },
             ],
           },
         ],

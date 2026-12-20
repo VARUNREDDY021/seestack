@@ -17,4 +17,7 @@ export default {
   'key-value-store': { term: 'Key-value store', def: 'A NoSQL database that stores each value under a unique key and finds it by that key.', eg: 'Redis' },
   'wide-column-store': { term: 'Wide-column store', def: 'A NoSQL database with tables whose rows can each have different columns.', eg: 'Apache Cassandra' },
   'graph-database': { term: 'Graph database', def: 'A NoSQL database that stores things (nodes) and the links between them (edges).', eg: 'Neo4j' },
+  'vertical-scaling': { term: 'Vertical scaling (scaling up)', def: 'Handling more work by moving to a bigger machine, with more processors, memory or faster disks.' },
+  'horizontal-scaling': { term: 'Horizontal scaling (scaling out)', def: 'Handling more work by adding more machines that run the same app and share the requests.' },
+  'session-state': { term: 'Session state', def: 'Data about one user’s visit that must survive between requests, such as who is logged in or what is in the cart.' },
 };

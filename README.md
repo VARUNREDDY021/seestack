@@ -2,7 +2,19 @@
 
 **Learn tech by seeing it.** Free, open-source, picture-by-picture lessons that take complete beginners from zero to real skills. Mobile-first.
 
-First course: **Cloud & AWS**: Beginner (5 chapters, 14 lessons), Intermediate (7 chapters, 15 lessons), Advanced (6 chapters, 15 lessons) and Professional (7 chapters, 15 lessons). More topics come next (networking, Linux, containers, system design, DevOps, AI).
+Live at **https://seestack.vercel.app**.
+
+| Course | Levels | Lessons |
+|---|---|---|
+| Cloud & AWS | Beginner → Professional | 59 |
+| Networking | Beginner → Professional | 36 |
+| Linux & the terminal | Beginner → Professional | 36 |
+| Docker & Kubernetes | Beginner → Professional | 36 |
+| System design | Beginner → Professional | 36 |
+| DevOps & CI/CD | Beginner → Professional | 36 |
+| AI basics | Beginner → Professional | 36 |
+
+Courses go live one at a time, after every lesson has been fact-checked and every scene reviewed. `js/courses.js` shows which are live.
 
 ## How it works
 - Every lesson is a short story of animated 2D scenes (hand-built SVG), with tappable glossary words, mini-games, a quiz and a list of sources.
@@ -23,8 +35,8 @@ Imports every lesson, renders every scene, and checks steps, quiz answers, gloss
 
 ## Add a lesson
 1. Add it to `js/courses.js` under a chapter with `ready: true`.
-2. Create `js/lessons/<id>.js` (copy `what-is-a-server.js`). Build scenes from `js/art.js` so the style stays consistent.
-3. Link glossary words with `[[shown text|glossary-key]]`; add new terms to `js/glossary.js`.
+2. Read [docs/LESSON-GUIDE.md](docs/LESSON-GUIDE.md), then create `js/lessons/<id>.js`. Build scenes from `js/art.js` so the style stays consistent.
+3. Link glossary words with `[[shown text|glossary-key]]`; add new terms to `js/gloss/<course>-<level>-<a|b>.js`.
 4. **Accuracy rule:** every fact must come from an authoritative source listed in `sources`. Date anything that changes (counts, prices, market share).
 5. Run `node tools/check.mjs`.
 

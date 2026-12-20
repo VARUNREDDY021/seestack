@@ -130,7 +130,7 @@ export default {
              <p>If the fingerprint ever <b>changes</b>, ssh shows a loud warning. The server may have been rebuilt, or someone may be pretending to be it. Ask before going on.</p>`,
       key: 'Check the fingerprint once. A changed one means: stop and ask.',
       scene: () => svg(`
-        ${at(10, 10, terminal([`$ ssh asha@${HOST}`, `The authenticity of host '${HOST} (${HOST})'`, "can't be established.", ['ED25519 key fingerprint is SHA256:Jv3q…', '#FFD98A'], 'This key is not known by any other names.', 'Are you sure you want to continue', 'connecting (yes/no/[fingerprint])?'], { w: 340, h: 150, size: 9.5, title: '' }), { anim: 'rise' })}
+        ${at(10, 10, terminal([`$ ssh asha@${HOST}`, 'The authenticity of host', `'${HOST} (${HOST})' can't be established.`, ['ED25519 key fingerprint is SHA256:Jv3q…', '#FFD98A'], 'This key is not known by any other names.', 'Are you sure you want to continue', 'connecting (yes/no/[fingerprint])?'], { w: 340, h: 150, size: 9.5, title: '' }), { anim: 'rise' })}
         <g class="rise" style="--d:1.9s"><rect x="14" y="172" width="140" height="62" rx="14" fill="#fff" stroke="#D5DCF7" stroke-width="1.6"/>
           ${tx(84, 191, 'ssh shows', { size: 10, color: C.muted })}<text x="84" y="216" text-anchor="middle" font-size="12" font-weight="800" fill="${C.ink}" ${MONO}>SHA256:Jv3q…</text></g>
         <g class="rise" style="--d:2.2s"><rect x="206" y="172" width="140" height="62" rx="14" fill="#fff" stroke="#D5DCF7" stroke-width="1.6"/>

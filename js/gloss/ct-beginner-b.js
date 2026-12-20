@@ -9,4 +9,6 @@ export default {
   'docker-host': { term: 'Host', def: 'The computer that Docker runs on. Its containers run inside it and share its operating system.' },
   volume: { term: 'Volume', def: 'Storage that Docker creates and manages outside any container. Its data stays when the container is removed.', eg: 'docker run -v shop-data:/data shop' },
   'bind-mount': { term: 'Bind mount', def: 'A folder from your own computer shown inside a container. Both sides see and change the same files.' },
+  'docker-compose': { term: 'Docker Compose', def: 'A tool that runs an app made of several containers from one file, compose.yaml.', eg: 'docker compose up' },
+  'compose-service': { term: 'Service (Compose)', def: 'One part of a Compose app, such as the website or the database. Compose runs it as one or more containers and lets other services reach it by its name.' },
 };

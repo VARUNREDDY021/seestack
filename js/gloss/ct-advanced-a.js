@@ -10,4 +10,9 @@ export default {
   'dynamic-provisioning': { term: 'Dynamic provisioning', def: 'Creating storage automatically when a PersistentVolumeClaim asks for it, using a StorageClass, instead of an admin making each volume by hand.' },
   'access-mode': { term: 'Access mode', def: 'How a volume may be mounted: ReadWriteOnce (one node), ReadOnlyMany, ReadWriteMany (many nodes) or ReadWriteOncePod (one pod).' },
   'reclaim-policy': { term: 'Reclaim policy', def: 'What happens to a PersistentVolume when its claim is deleted: Delete removes it and the real storage; Retain keeps it for an admin.' },
+  'resource-request': { term: 'Resource request', def: 'The CPU and memory a container books. The scheduler only puts a pod on a node with that much unbooked.', eg: 'cpu: 250m, memory: 64Mi' },
+  'resource-limit': { term: 'Resource limit', def: 'The most CPU or memory a container may use. Over the CPU limit it is slowed; over the memory limit it can be killed.' },
+  'cpu-throttling': { term: 'CPU throttling', def: 'When the kernel makes a container wait because it has used its share of CPU time. It runs slower but is not stopped.' },
+  'qos-class': { term: 'QoS class', def: 'A label Kubernetes gives every pod from its requests and limits: Guaranteed, Burstable or BestEffort. It decides who is evicted first when a node runs short.' },
+  'pod-eviction': { term: 'Pod eviction', def: 'When the kubelet stops pods on a node that is running short of memory or disk, to protect the node.' },
 };

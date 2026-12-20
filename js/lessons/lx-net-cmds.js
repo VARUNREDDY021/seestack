@@ -132,8 +132,8 @@ export default {
         ${flow('M258 76 C 210 96, 160 96, 110 76', { color: C.mint, dur: 1.1, dots: 1, delay: 1.1 })}
         ${pill(184, 24, 'echo request', { bg: C.sky, size: 10, d: .6 })}${pill(184, 102, 'echo reply', { bg: C.mint, size: 10, d: 1.1 })}
         ${at(166, 46, stopwatch(C.coral), { s: .85, d: .8 })}
-        ${at(10, 126, terminal(['$ ping -c 3 192.168.1.1', ['64 bytes from 192.168.1.1: icmp_seq=1 ttl=64 time=1.84 ms', '#8FF0C8'], ['3 packets transmitted, 3 received, 0% packet loss', '#FFD98A']], { w: 340, h: 92, size: 9.5, title: '' }), { anim: 'rise', d: 1.2 })}
-        ${txt(180, 240, 'output shortened', { size: 9.5, color: C.muted, d: 1.6 })}
+        ${at(10, 122, terminal(['$ ping -c 3 192.168.1.1', ['64 bytes from 192.168.1.1: icmp_seq=1 ttl=64', '#8FF0C8'], ['time=1.84 ms', '#8FF0C8'], ['3 packets transmitted, 3 received, 0% packet loss', '#FFD98A']], { w: 340, h: 108, size: 9.5, title: '' }), { anim: 'rise', d: 1.2 })}
+        ${txt(180, 249, 'output shortened', { size: 9.5, color: C.muted, d: 1.6 })}
       `, { label: 'A laptop sends an echo request to the router and gets an echo reply; ping reports the time and 0 percent packet loss' }),
     },
     {
